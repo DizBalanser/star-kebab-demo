@@ -489,7 +489,7 @@ function renderMenu() {
     photo.height = 533;
     photo.loading = "lazy";
     photo.decoding = "async";
-    photo.src = "assets/menu/" + item.photo + ".webp";
+    photo.src = "assets/menu/" + item.photo + ".webp?v=5";
     media.append(photo);
 
     if (item.tag && text().tags[item.tag]) {
