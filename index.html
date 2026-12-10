@@ -3,241 +3,300 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Star Kebab Nyugati · Friss török street food, grill és dürüm Budapesten, mindennap 09:00–05:00.">
+<meta name="description" content="Star Kebab Nyugati · Autentikus török grill, Adana dürüm és İskender kebab Budapest szívében, mindennap 09:00–05:00.">
 <title>Star Kebab · Nyugati, Budapest</title>
 <meta property="og:title" content="Star Kebab · Nyugati, Budapest">
-<meta property="og:description" content="Friss török grillek, dürümök és tálak a Nyugatinál — 09:00–05:00. Wolt &amp; foodora rendelés egy kattintással.">
+<meta property="og:description" content="Autentikus török grillek, dürümök és İskender kebab a Nyugatinál — 09:00–05:00. Wolt &amp; foodora rendelés egy kattintással.">
 <meta property="og:image" content="https://dizbalanser.github.io/star-kebab-demo/assets/food.webp">
 <meta property="og:url" content="https://dizbalanser.github.io/star-kebab-demo/">
 <meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script defer src="site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main" data-copy="skip">Ugrás a tartalomhoz</a>
 
-<div class="demo-bar" role="note">
-  <span class="demo-pill" data-copy="demoBadge">DEMO PREVIEW · Star Kebab Nyugati</span>
-</div>
-
-<header class="header">
-  <a class="brand" href="#main" aria-label="Star Kebab">★ <span>STAR KEBAB</span></a>
-  <nav aria-label="Star Kebab">
-    <a href="#menu" data-copy="menu">Étlap</a>
-    <a href="#delivery" data-copy="delivery">Rendelés</a>
-    <a href="#reserve" data-copy="reserve">Asztalfoglalás</a>
-    <a href="#reviews" data-copy="reviews">Vélemények</a>
-    <a href="#visit" data-copy="location">Elérhetőség</a>
-  </nav>
-  <div class="header-right">
-    <div class="languages" aria-label="Language">
-      <button type="button" data-lang="hu" aria-pressed="true">HU</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+<header class="header-wrap" id="site-header">
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div class="top-meta">
+        <span class="top-loc">NYUGATI · TERÉZ KÖRÚT 62</span>
+        <span id="open-status" class="status-pill is-open">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="open-status-text">Nyitva · 05:00-ig</span>
+        </span>
+        <a class="top-phone" data-tel data-phone>+36 70 390 7626</a>
+      </div>
+      <div class="top-right">
+        <span class="demo-tag" data-copy="demoTag">DEMO</span>
+        <div class="languages" aria-label="Language">
+          <button type="button" data-lang="hu" aria-pressed="true">HU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
     </div>
-    <button type="button" class="button primary header-cta" data-open-order data-copy="orderNow">Rendelés most</button>
+  </div>
+
+  <div class="main-nav">
+    <a class="brand" href="#main" aria-label="Star Kebab">
+      <span class="brand-star" aria-hidden="true">★</span>
+      <span>STAR KEBAB</span>
+    </a>
+    <nav aria-label="Star Kebab">
+      <a href="#menu" data-copy="menu">Étlap</a>
+      <a href="#delivery" data-copy="delivery">Rendelés</a>
+      <a href="#reserve" data-copy="reserve">Foglalás</a>
+      <a href="#visit" data-copy="location">Elérhetőség</a>
+    </nav>
+    <button type="button" class="btn-gold nav-cta" data-open-order data-copy="orderOnline">Online rendelés</button>
   </div>
 </header>
 
 <main id="main">
   <section class="hero">
-    <div class="hero-text">
-      <div class="hero-meta">
-        <span id="open-status" class="status-pill is-open"><span class="status-dot" aria-hidden="true"></span><span id="open-status-text">Nyitva · 05:00-ig</span></span>
-        <p class="eyebrow" data-copy="eyebrowHero">BUDAPEST · NYUGATI · 09:00–05:00</p>
-      </div>
-      <h1>STAR<br>KEBAB<span>.</span></h1>
-      <p class="tagline" data-copy="tagline">Friss török grillek, dürümök és tálak a Nyugatinál — majdnem hajnalig.</p>
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/food.webp" srcset="assets/food-small.webp 600w, assets/food.webp 1200w" sizes="100vw" width="1200" height="800" fetchpriority="high" alt="">
+    </div>
+    <div class="hero-scrim" aria-hidden="true"></div>
 
-      <ul class="trust-badges" aria-label="Highlights">
-        <li data-copy="badgeHalal">100% Halal Grill</li>
-        <li data-copy="badgeLate">Nyitva 05:00-ig</li>
-        <li data-copy="badgeWalk">2 perc a Nyugatitól</li>
+    <div class="hero-content">
+      <p class="eyebrow-gold" data-copy="eyebrowHero">AUTENTIKUS TÖRÖK GRILL · NYUGATI, BUDAPEST</p>
+      <h1 data-copy="heroTitle">Star Kebab</h1>
+      <p class="hero-tagline" data-copy="tagline">Faszénen sült Adana, İskender és friss török klasszikusok a Teréz körúton — mindennap hajnal 5-ig.</p>
+
+      <div class="hero-ctas">
+        <button type="button" class="btn-gold lg" data-open-order data-copy="orderDelivery">Házhozszállítás</button>
+        <a class="btn-glass lg" href="#menu" data-copy="exploreMenu">Étlap felfedezése</a>
+      </div>
+
+      <ul class="hero-trust" aria-label="Highlights">
+        <li data-copy="badgeHalal">100% Halal Faszén Grill</li>
+        <li data-copy="badgeLate">Mindennap 09:00–05:00</li>
+        <li><span class="gold-star" aria-hidden="true">★</span> 4.0 · <span data-copy="reviewsSummaryShort">5 184 Google-vélemény</span></li>
       </ul>
+    </div>
+  </section>
 
-      <div class="actions hero-actions">
-        <button type="button" class="button primary" data-open-order data-copy="orderNow">Rendelés most</button>
-        <a class="button outline" href="#menu" data-copy="menu">Étlap</a>
-        <a class="button outline" data-map target="_blank" rel="noopener" data-copy="directions">Útvonal</a>
+  <section class="story section-dark" aria-labelledby="story-title">
+    <div class="container story-grid">
+      <div class="story-media">
+        <figure class="frame-facade">
+          <img src="assets/facade.webp" width="960" height="720" loading="lazy" alt="A Star Kebab Grill bejárata a Teréz körúton" data-alt="facadeAlt">
+          <figcaption data-copy="facade">Bejárat · Teréz körút 62</figcaption>
+        </figure>
+        <figure class="frame-interior">
+          <img src="assets/interior.webp" width="720" height="960" loading="lazy" alt="A nyugati Star Kebab étterem vendégtere" data-alt="interiorAlt">
+          <figcaption data-copy="interior">Tágas vendégtér</figcaption>
+        </figure>
       </div>
 
-      <div class="quick-platforms">
-        <span class="quick-label" data-copy="quickOrderLabel">Azonnali házhozszállítás:</span>
-        <div class="platform-pills">
-          <a class="platform-btn wolt" data-wolt href="https://wolt.com/hu/hun/budapest/restaurant/star-kebab-nyugati" target="_blank" rel="noopener">
-            <span class="dot" aria-hidden="true"></span>
-            <span data-copy="woltOrder">Rendelés Wolton</span>
-          </a>
-          <a class="platform-btn foodora" data-foodora href="https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62" target="_blank" rel="noopener">
-            <span class="dot" aria-hidden="true"></span>
-            <span data-copy="foodoraOrder">Rendelés foodorán</span>
-          </a>
+      <div class="story-copy">
+        <p class="eyebrow-gold" data-copy="storyEyebrow">ISZTAMBUL ÍZEI A NYUGATINÁL</p>
+        <h2 id="story-title" data-copy="storyTitle">Hagyományos török vendégszeretet, frissen a grillről.</h2>
+        <p class="story-lead" data-copy="storyText">Két percre a Nyugati pályaudvartól, tágas, elegáns vendégtérrel és nyitott grillkonyhával várunk reggeltől egészen hajnal öt óráig — akár egy gyors dürümre, akár bőséges İskender vacsorára érkezel.</p>
+
+        <div class="stat-row">
+          <div class="stat-box">
+            <strong>09:00–05:00</strong>
+            <span data-copy="statHours">Mindennap nyitva</span>
+          </div>
+          <div class="stat-box">
+            <strong>5 184+</strong>
+            <span data-copy="statReviews">Google-értékelés</span>
+          </div>
+          <div class="stat-box">
+            <strong>100% Halal</strong>
+            <span data-copy="statQuality">Friss alapanyagok</span>
+          </div>
         </div>
       </div>
-
-      <a class="hero-rating" href="#reviews"><span aria-hidden="true">★</span> <span data-rating>4,0/5</span> · <span data-copy="reviewsSummaryShort">5 100+ Google-vélemény</span></a>
     </div>
-
-    <figure class="hero-photo">
-      <img src="assets/food.webp" srcset="assets/food-small.webp 560w, assets/food.webp 1000w" sizes="(max-width: 700px) 100vw, 54vw" width="1000" height="750" fetchpriority="high" alt="Török grillezett ételek és lepények egy asztalon">
-      <figcaption><a href="https://www.google.com/maps/contrib/104272265775153277232" target="_blank" rel="noopener">Benjamin Bodnár · Google Maps</a></figcaption>
-    </figure>
   </section>
 
-  <section id="menu" class="section menu">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow" data-copy="menuEyebrow">FRISSEN A GRILLRŐL</p>
-        <h2 data-copy="menu">Étlap</h2>
+  <section id="menu" class="menu-section section-ivory">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow-muted" data-copy="menuEyebrow">KONYHÁNK KÍNÁLATA</p>
+          <h2 data-copy="menuHeading">Válogatott Étlap</h2>
+        </div>
+        <p class="head-sub" data-copy="menuIntro">Frissen készült dürümök, tálak, levesek és török édességek — koppints bármelyik fogásra a gyors rendeléshez.</p>
       </div>
-      <p data-copy="menuIntro">Válogatás a Nyugati étlapról — válassz ételt és rendelj egy kattintással.</p>
-    </div>
 
-    <div class="menu-controls">
-      <div class="filters" id="filters"></div>
-      <label for="menu-search">
-        <span data-copy="searchMenu">Keresés az étlapon</span>
-        <input type="search" id="menu-search" autocomplete="off" placeholder="Pl. adana, gyros, baklava...">
-      </label>
-    </div>
+      <div class="menu-toolbar">
+        <div class="tab-bar" id="filters" role="tablist" aria-label="Menu categories"></div>
+        <label class="search-field" for="menu-search">
+          <span class="sr-only" data-copy="searchMenu">Keresés az étlapon</span>
+          <input type="search" id="menu-search" autocomplete="off" placeholder="Keresés (pl. adana, iskender, baklava)...">
+        </label>
+      </div>
 
-    <p id="menu-status" class="form-note" role="status" hidden></p>
-    <ul class="menu-grid" id="dishes"></ul>
+      <p id="menu-status" class="form-note" role="status" hidden></p>
+      <ul class="menu-grid" id="dishes"></ul>
 
-    <div class="menu-footer">
-      <a class="text-link" data-wolt href="https://wolt.com/hu/hun/budapest/restaurant/star-kebab-nyugati" target="_blank" rel="noopener" data-copy="fullMenu">Teljes étlap és élő árak a Wolton →</a>
+      <div class="menu-bottom">
+        <a class="gold-link" data-wolt href="https://wolt.com/hu/hun/budapest/restaurant/star-kebab-nyugati" target="_blank" rel="noopener" data-copy="fullMenu">Teljes étlap és élő árak a Wolton →</a>
+      </div>
     </div>
   </section>
 
-  <section id="delivery" class="section delivery">
-    <div class="delivery-inner">
-      <div class="delivery-copy">
-        <p class="eyebrow light" data-copy="deliveryEyebrow">GYORS RENDELÉS · 09:00–05:00</p>
+  <section id="delivery" class="delivery-section section-dark">
+    <div class="container">
+      <div class="delivery-head">
+        <p class="eyebrow-gold" data-copy="deliveryEyebrow">KÉNYELMES RENDELÉS</p>
         <h2 data-copy="deliveryTitle">Rendelj házhoz vagy elvitelre</h2>
-        <p data-copy="deliveryIntro">Egy koppintás — azonnal megnyílik a Star Kebab Nyugati a Wolton vagy a foodorán, élő árakkal és gyors kiszállítással.</p>
+        <p class="delivery-sub" data-copy="deliveryIntro">Válaszd a kedvenc futárplatformod az azonnali rendeléshez, vagy hívj minket közvetlenül friss elvitelhez.</p>
       </div>
-      <div class="delivery-actions">
-        <a class="button wolt-solid" data-wolt href="https://wolt.com/hu/hun/budapest/restaurant/star-kebab-nyugati" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
-          <span data-copy="woltOrder">Rendelés Wolton</span>
+
+      <div class="delivery-cards">
+        <a class="deliv-card" data-wolt href="https://wolt.com/hu/hun/budapest/restaurant/star-kebab-nyugati" target="_blank" rel="noopener">
+          <div class="deliv-top">
+            <span class="brand-dot wolt" aria-hidden="true"></span>
+            <span class="deliv-kicker">Wolt</span>
+          </div>
+          <h3 data-copy="woltOrder">Rendelés Wolton</h3>
+          <p data-copy="woltDesc">Élő étlap, fotók és gyors budapesti kiszállítás egy koppintással.</p>
+          <span class="deliv-arrow" data-copy="openPlatform">Megnyitás →</span>
         </a>
-        <a class="button foodora-solid" data-foodora href="https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h13l4 5H3v-5Z"/><circle cx="7.5" cy="19.5" r="1.5"/><circle cx="17.5" cy="19.5" r="1.5"/></svg>
-          <span data-copy="foodoraOrder">Rendelés foodorán</span>
+
+        <a class="deliv-card" data-foodora href="https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62" target="_blank" rel="noopener">
+          <div class="deliv-top">
+            <span class="brand-dot foodora" aria-hidden="true"></span>
+            <span class="deliv-kicker">foodora</span>
+          </div>
+          <h3 data-copy="foodoraOrder">Rendelés foodorán</h3>
+          <p data-copy="foodoraDesc">Kényelmes rendelés és nyomon követhető szállítás a Teréz körútról.</p>
+          <span class="deliv-arrow" data-copy="openPlatform">Megnyitás →</span>
         </a>
-        <a class="button outline-light" data-tel>
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-          <span data-copy="pickupCall">Hívás elvitelhez</span>
+
+        <a class="deliv-card" data-tel>
+          <div class="deliv-top">
+            <span class="brand-dot gold" aria-hidden="true"></span>
+            <span class="deliv-kicker" data-phone>+36 70 390 7626</span>
+          </div>
+          <h3 data-copy="pickupCall">Hívás elvitelhez</h3>
+          <p data-copy="pickupDesc">Előrendelés telefonon — vedd át sorban állás nélkül a Nyugatinál.</p>
+          <span class="deliv-arrow" data-copy="callNow">Hívás most →</span>
         </a>
       </div>
     </div>
   </section>
 
-  <section id="reserve" class="section reserve">
-    <div>
-      <p class="eyebrow" data-copy="reserveEyebrow">ASZTALFOGLALÁS</p>
-      <h2 data-copy="reserve">Asztalfoglalás</h2>
-      <p data-copy="reserveIntro">Készíts gyors foglalási üzenetet, vagy érdeklődj telefonon nagyobb társaság esetén.</p>
-      <a class="text-link" data-tel data-copy="call">Étterem hívása</a>
-      <p class="phone" data-phone></p>
-    </div>
-    <form id="booking" class="paper">
-      <div class="form-grid">
-        <label><span data-copy="date">Dátum</span><input type="date" id="date" required><small id="date-error" class="error"></small></label>
-        <label><span data-copy="time">Időpont</span><input type="time" id="time" required><small id="time-error" class="error"></small></label>
-        <label><span data-copy="guests">Vendégek</span><select id="guests" required></select></label>
-      </div>
-      <p class="form-note" data-copy="availability">Az asztal elérhetőségét az étterem tudja megerősíteni.</p>
-      <button class="button primary" type="submit" data-copy="prepare">Kérés előkészítése</button>
-      <div class="result" id="result" hidden>
-        <p class="form-note" data-copy="prepared">Demó · A kérés szövege elkészült.</p>
-        <textarea id="request" readonly rows="3" aria-label="Foglalási kérés"></textarea>
-        <div class="actions">
-          <button type="button" class="button outline" data-copy-action="request" data-copy="copyRequest">Kérés másolása</button>
-          <a id="whatsapp" class="button primary" target="_blank" rel="noopener" hidden data-copy="whatsapp">Megnyitás WhatsAppban</a>
+  <section class="guest-section section-ivory">
+    <div class="container">
+      <div class="reviews-layout">
+        <div class="reviews-lead">
+          <p class="eyebrow-muted" data-copy="reviewsEyebrow">VENDÉGEINK MONDTÁK</p>
+          <h2 data-copy="reviews">Vélemények</h2>
+          <div class="rating-display">
+            <span class="rating-big" data-rating>4,0/5</span>
+            <span class="rating-stars" aria-hidden="true">★★★★☆</span>
+          </div>
+          <p class="rating-count" id="review-count"></p>
+          <p class="form-note" id="review-date"></p>
+          <a class="btn-ink" data-review-link target="_blank" rel="noopener" data-copy="readReviews">Google Maps vélemények</a>
         </div>
-        <p id="request-status" role="status" class="form-note"></p>
-      </div>
-    </form>
-  </section>
 
-  <section id="reviews" class="section reviews">
-    <div class="review-summary">
-      <p class="eyebrow" data-copy="reviewsEyebrow">VENDÉGEINK MONDTÁK</p>
-      <h2 data-copy="reviews">Vélemények</h2>
-      <p class="rating-number"><span data-rating>4,0/5</span><span aria-hidden="true"> ★</span></p>
-      <p class="rating-count" id="review-count"></p>
-      <p class="form-note" id="review-date"></p>
-      <a class="button outline" data-review-link target="_blank" rel="noopener" data-copy="readReviews">Összes vélemény a Google Térképen</a>
-    </div>
-    <div class="review-detail">
-      <blockquote class="review-card">
-        <div class="stars-row" aria-label="5 out of 5">★★★★★</div>
-        <p data-copy="reviewQuote">„Mindig friss, fűszeres és bőséges adag — késő este a Nyugatinál verhetetlen.”</p>
-        <footer><span>Vivien Pászti</span><small data-copy="reviewExcerpt">Google-vélemény · 5/5</small></footer>
-      </blockquote>
-      <blockquote class="review-card">
-        <div class="stars-row" aria-label="5 out of 5">★★★★★</div>
-        <p data-copy="secondReviewQuote">„Gyors kiszolgálás, igazi török ízek és még hajnali 3-kor is forró, friss dürümöt kapsz.”</p>
-        <footer><span>Dániel K.</span><small data-copy="reviewExcerpt">Google-vélemény · 5/5</small></footer>
-      </blockquote>
-      <blockquote class="review-card">
-        <div class="stars-row" aria-label="5 out of 5">★★★★★</div>
-        <p data-copy="thirdReviewQuote">„Kedves csapat és nagy adagok — az İskender és az Adana dürüm különösen top.”</p>
-        <footer><span>Emre T.</span><small data-copy="reviewExcerpt">Google-vélemény · 5/5</small></footer>
-      </blockquote>
-    </div>
-  </section>
-
-  <section id="visit" class="section visit">
-    <div>
-      <p class="eyebrow">NYUGATI PÁLYAUDVAR</p>
-      <h2 data-copy="visit">Hol találsz minket?</h2>
-      <address id="address">1066 Budapest, Teréz körút 62</address>
-      <p class="hours"><strong data-copy="hours">Nyitvatartás</strong> · <span data-copy="schedule">Mindennap 09:00–05:00 (másnap)</span></p>
-      <a class="text-link" data-place target="_blank" rel="noopener" data-copy="checkHours">Aktuális nyitvatartás a Google Térképen</a>
-    </div>
-    <div>
-      <div class="actions">
-        <a class="button primary" data-map target="_blank" rel="noopener" data-copy="directions">Útvonal</a>
-        <button class="button outline" type="button" data-copy-action="address" data-copy="copyAddress">Cím másolása</button>
-        <a class="button outline" data-tel data-copy="call">Étterem hívása</a>
+        <div class="quote-grid">
+          <blockquote class="quote-card">
+            <div class="stars-row" aria-label="5 out of 5">★★★★★</div>
+            <p data-copy="reviewQuote">„Mindig friss, fűszeres és bőséges adag — késő este a Nyugatinál verhetetlen.”</p>
+            <footer><span>Vivien Pászti</span><small data-copy="reviewExcerpt">Google-vélemény · 5/5</small></footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <div class="stars-row" aria-label="5 out of 5">★★★★★</div>
+            <p data-copy="secondReviewQuote">„Gyors kiszolgálás, igazi török ízek és még hajnali 3-kor is forró, friss dürümöt kapsz.”</p>
+            <footer><span>Dániel K.</span><small data-copy="reviewExcerpt">Google-vélemény · 5/5</small></footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <div class="stars-row" aria-label="5 out of 5">★★★★★</div>
+            <p data-copy="thirdReviewQuote">„Kedves csapat és nagy adagok — az İskender és az Adana dürüm különösen top.”</p>
+            <footer><span>Emre T.</span><small data-copy="reviewExcerpt">Google-vélemény · 5/5</small></footer>
+          </blockquote>
+        </div>
       </div>
-      <p id="address-status" role="status" class="form-note"></p>
-    </div>
-    <div class="visit-photos" aria-label="Star Kebab Nyugati">
-      <figure>
-        <img src="assets/facade.webp" width="960" height="720" loading="lazy" alt="A Star Kebab Grill bejárata a Teréz körúton" data-alt="facadeAlt">
-        <figcaption><span data-copy="facade">Bejárat a Teréz körúton</span><a href="https://www.google.com/maps/contrib/103626969450607375612" target="_blank" rel="noopener">Moldender · Google Maps</a></figcaption>
-      </figure>
-      <figure>
-        <img src="assets/interior.webp" width="720" height="960" loading="lazy" alt="A nyugati Star Kebab étterem vendégtere" data-alt="interiorAlt">
-        <figcaption><span data-copy="interior">Vendégtér</span><a href="https://www.google.com/maps/contrib/111611258133797905218" target="_blank" rel="noopener">Firoz Firu · Google Maps</a></figcaption>
-      </figure>
+
+      <div id="reserve" class="reserve-visit-grid">
+        <div class="reserve-card">
+          <p class="eyebrow-muted" data-copy="reserveEyebrow">ASZTALFOGLALÁS</p>
+          <h3 class="card-heading" data-copy="reserveHeading">Készíts gyors foglalási kérést</h3>
+          <p class="card-sub" data-copy="reserveIntro">Add meg az időpontot és a létszámot, vagy hívj minket közvetlenül nagyobb társaság esetén.</p>
+
+          <form id="booking" class="booking-form">
+            <div class="form-grid">
+              <label><span data-copy="date">Dátum</span><input type="date" id="date" required><small id="date-error" class="error"></small></label>
+              <label><span data-copy="time">Időpont</span><input type="time" id="time" required><small id="time-error" class="error"></small></label>
+              <label><span data-copy="guests">Vendégek</span><select id="guests" required></select></label>
+            </div>
+            <p class="form-note" data-copy="availability">Az asztal elérhetőségét az étterem tudja megerősíteni.</p>
+            <div class="form-actions">
+              <button class="btn-gold" type="submit" data-copy="prepare">Kérés előkészítése</button>
+              <a class="btn-ink-outline" data-tel data-copy="call">Étterem hívása</a>
+            </div>
+            <div class="result" id="result" hidden>
+              <p class="form-note" data-copy="prepared">Demó · A kérés szövege elkészült.</p>
+              <textarea id="request" readonly rows="3" aria-label="Foglalási kérés"></textarea>
+              <div class="form-actions">
+                <button type="button" class="btn-ink-outline" data-copy-action="request" data-copy="copyRequest">Kérés másolása</button>
+                <a id="whatsapp" class="btn-gold" target="_blank" rel="noopener" hidden data-copy="whatsapp">Megnyitás WhatsAppban</a>
+              </div>
+              <p id="request-status" role="status" class="form-note"></p>
+            </div>
+          </form>
+        </div>
+
+        <div id="visit" class="visit-card">
+          <p class="eyebrow-gold" data-copy="visitEyebrow">NYUGATI PÁLYAUDVAR</p>
+          <h3 class="card-heading light" data-copy="visit">Hol találsz minket?</h3>
+          <address id="address">1066 Budapest, Teréz körút 62</address>
+          <p class="hours-line"><strong data-copy="hours">Nyitvatartás</strong> · <span data-copy="schedule">Mindennap 09:00–05:00</span></p>
+          <p class="phone-line" data-phone>+36 70 390 7626</p>
+
+          <div class="visit-actions">
+            <a class="btn-gold" data-map target="_blank" rel="noopener" data-copy="directions">Útvonal tervezése</a>
+            <button class="btn-glass" type="button" data-copy-action="address" data-copy="copyAddress">Cím másolása</button>
+            <a class="btn-glass" data-tel data-copy="call">Hívás</a>
+          </div>
+          <p id="address-status" role="status" class="form-note light"></p>
+          <a class="gold-link small" data-place target="_blank" rel="noopener" data-copy="checkHours">Aktuális nyitvatartás a Google Térképen →</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <a class="brand" href="#main">★ <span>STAR KEBAB</span></a>
-  <small data-copy="demo">Bemutató weboldal · Star Kebab Nyugati</small>
+<footer class="site-footer section-dark">
+  <div class="container footer-inner">
+    <a class="brand" href="#main"><span class="brand-star" aria-hidden="true">★</span><span>STAR KEBAB</span></a>
+    <small data-copy="demo">Bemutató weboldal · Star Kebab Nyugati · 1066 Budapest, Teréz körút 62</small>
+  </div>
 </footer>
 
-<nav class="mobile-dock" aria-label="Quick actions">
+<div class="floating-capsule" aria-label="Quick actions">
+  <button type="button" class="cap-btn primary" data-open-order data-copy="orderDelivery">Házhozszállítás</button>
+  <span class="cap-sep" aria-hidden="true"></span>
+  <a href="#reserve" class="cap-btn" data-copy="reserve">Foglalás</a>
+</div>
+
+<nav class="mobile-dock" aria-label="Mobile quick actions">
   <a href="#menu" class="dock-item">
-    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
     <span data-copy="dockMenu">Étlap</span>
   </a>
   <button type="button" class="dock-item dock-order" data-open-order>
-    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
     <span data-copy="dockOrder">Rendelés</span>
   </button>
   <a data-map target="_blank" rel="noopener" class="dock-item">
-    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"/><circle cx="12" cy="11" r="2"/></svg>
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"/><circle cx="12" cy="11" r="2"/></svg>
     <span data-copy="dockMap">Útvonal</span>
   </a>
   <a data-tel class="dock-item">
-    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
     <span data-copy="dockCall">Hívás</span>
   </a>
 </nav>
@@ -247,7 +306,7 @@
   <div class="modal-sheet">
     <div class="modal-head">
       <div>
-        <p class="eyebrow" data-copy="modalEyebrow">GYORS RENDELÉS</p>
+        <p class="eyebrow-gold" data-copy="modalEyebrow">GYORS RENDELÉS</p>
         <h3 id="order-modal-title" data-copy="modalTitle">Válassz rendelési módot</h3>
       </div>
       <button type="button" class="modal-close" data-close-order aria-label="Close">×</button>
@@ -255,16 +314,16 @@
     <p id="order-dish-note" class="dish-note" hidden></p>
     <p class="modal-sub" data-copy="modalSubtitle">Válaszd ki a kedvenc platformod — közvetlenül a Star Kebab Nyugati oldalára viszünk.</p>
     <div class="modal-actions">
-      <a class="button wolt-solid full" data-wolt href="https://wolt.com/hu/hun/budapest/restaurant/star-kebab-nyugati" target="_blank" rel="noopener">
-        <span data-copy="woltOrder">Rendelés Wolton</span>
+      <a class="modal-platform wolt" data-wolt href="https://wolt.com/hu/hun/budapest/restaurant/star-kebab-nyugati" target="_blank" rel="noopener">
+        <span class="modal-plat-left"><span class="brand-dot wolt" aria-hidden="true"></span><span data-copy="woltOrder">Rendelés Wolton</span></span>
         <span aria-hidden="true">→</span>
       </a>
-      <a class="button foodora-solid full" data-foodora href="https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62" target="_blank" rel="noopener">
-        <span data-copy="foodoraOrder">Rendelés foodorán</span>
+      <a class="modal-platform foodora" data-foodora href="https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62" target="_blank" rel="noopener">
+        <span class="modal-plat-left"><span class="brand-dot foodora" aria-hidden="true"></span><span data-copy="foodoraOrder">Rendelés foodorán</span></span>
         <span aria-hidden="true">→</span>
       </a>
-      <a class="button outline full" data-tel>
-        <span data-copy="pickupCall">Hívás elvitelhez</span>
+      <a class="modal-platform pickup" data-tel>
+        <span class="modal-plat-left"><span class="brand-dot gold" aria-hidden="true"></span><span data-copy="pickupCall">Hívás elvitelhez</span></span>
         <span aria-hidden="true">📞</span>
       </a>
     </div>
