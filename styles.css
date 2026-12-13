@@ -90,16 +90,22 @@ h3{font-size:1.5rem;line-height:1.15}
 .nav-cta{min-height:40px;padding:.45rem 1.15rem;font-size:.82rem;letter-spacing:.03em}
 
 /* Section 1: Fullscreen Cinematic Hero */
-.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;padding:8.5rem 0 4.5rem;overflow:hidden;background:var(--espresso)}
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;padding:7.5rem 0 0;overflow:hidden;background:var(--espresso)}
 .hero-bg{position:absolute;inset:0;z-index:0}
 .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 55%;transform:scale(1.02)}
 .hero-scrim{position:absolute;inset:0;z-index:1;background:
-  linear-gradient(to bottom,rgba(20,17,15,.82) 0%,rgba(20,17,15,.32) 42%,rgba(20,17,15,.88) 88%,#14110f 100%),
-  linear-gradient(to right,rgba(20,17,15,.82) 0%,rgba(20,17,15,.42) 55%,rgba(20,17,15,.18) 100%)}
+  linear-gradient(to bottom,rgba(20,17,15,.8) 0%,rgba(20,17,15,.26) 40%,rgba(20,17,15,.88) 90%,#14110f 100%),
+  linear-gradient(to right,rgba(20,17,15,.88) 0%,rgba(20,17,15,.52) 52%,rgba(20,17,15,.14) 100%)}
 .hero-content{position:relative;z-index:2;max-width:1280px;width:100%;margin:0 auto;padding:0 clamp(1.1rem,4vw,3rem)}
-.hero-tagline{max-width:48ch;margin:1rem 0 1.8rem;font-size:clamp(1.02rem,1.6vw,1.22rem);color:rgba(246,240,230,.9)}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:2.2rem}
-.hero-trust{list-style:none;padding:1.25rem 0 0;margin:0;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;gap:.75rem 2rem;font-size:.86rem;font-weight:600;color:rgba(246,240,230,.88)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1.25rem,3vw,3rem);align-items:end}
+.hero-copy{padding-bottom:clamp(2.8rem,5vw,4.5rem)}
+.hero-tagline{max-width:48ch;margin:1rem 0 1.65rem;font-size:clamp(1.02rem,1.6vw,1.22rem);color:rgba(246,240,230,.92)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:2rem}
+.hero-phone-btn{gap:.5rem;border-color:rgba(200,162,83,.55);color:var(--gold)}
+.hero-phone-btn:hover{color:#fff;border-color:var(--gold)}
+.hero-trust{list-style:none;padding:1.2rem 0 0;margin:0;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;gap:.75rem 2rem;font-size:.86rem;font-weight:600;color:rgba(246,240,230,.88)}
+.hero-chef{margin:0;justify-self:end;align-self:end;line-height:0;pointer-events:none}
+.hero-chef img{display:block;width:clamp(280px,34vw,445px);height:auto;filter:drop-shadow(0 24px 42px rgba(0,0,0,.68));-webkit-mask-image:linear-gradient(to bottom,#000 84%,transparent 100%);mask-image:linear-gradient(to bottom,#000 84%,transparent 100%)}
 .gold-star{color:var(--gold)}
 
 /* Section 2: Atmosphere & Real Budapest Photos (Kaşıbeyaz / Hamdi Dark Split) */
@@ -242,7 +248,15 @@ textarea{resize:vertical;margin-bottom:.75rem}
   .main-nav nav{display:none}
   .brand{font-size:1.3rem}
   .nav-cta{display:none}
-  .hero{min-height:86svh;padding:6.8rem 0 3.2rem}
+  .hero{min-height:86svh;padding:5.6rem 0 0}
+  .hero-grid{grid-template-columns:1fr;gap:.25rem}
+  .hero-copy{padding-bottom:.25rem}
+  .hero-tagline{margin:.55rem 0 1rem;font-size:.96rem}
+  .hero-ctas{gap:.5rem;margin-bottom:.95rem}
+  .hero-ctas .lg{min-height:44px;padding:.5rem 1.05rem;font-size:.86rem}
+  .hero-trust{padding-top:.75rem;gap:.35rem 1rem;font-size:.78rem}
+  .hero-chef{justify-self:center}
+  .hero-chef img{width:min(74vw,295px)}
   .story-media{grid-template-columns:1fr}
   .frame-facade img,.frame-interior img{height:240px}
   .stat-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
