@@ -70,6 +70,14 @@ h3{font-size:1.5rem;line-height:1.15}
 
 .main-nav{max-width:1280px;margin:0 auto;padding:.75rem clamp(1.1rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:1.2rem}
 .brand{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;font-size:1.55rem;letter-spacing:.06em;color:#fff;white-space:nowrap}
+.brand-logo-svg{display:block;height:48px;width:auto}
+.site-footer .brand-logo-svg{height:42px}
+.hero-halal-item{display:inline-flex;align-items:center;gap:.5rem}
+.halal-seal{display:inline-flex;line-height:0;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+.stat-halal-row{display:inline-flex;align-items:center;gap:.5rem}
+.halal-seal-sm{flex-shrink:0}
+.footer-brand-group{display:inline-flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.footer-halal-pill{display:inline-flex;align-items:center;gap:.45rem;padding:.24rem .68rem .24rem .3rem;border-radius:999px;background:rgba(20,83,45,.32);border:1px solid rgba(212,175,55,.45);font-size:.78rem;font-weight:700;letter-spacing:.04em;color:#f7e3a1}
 .brand-star{color:var(--gold);font-size:1.15rem}
 .main-nav nav{display:flex;align-items:center;gap:1.85rem}
 .main-nav nav a{text-decoration:none;font-size:.86rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(246,240,230,.9);transition:color .16s}
@@ -124,6 +132,23 @@ h3{font-size:1.5rem;line-height:1.15}
 
 /* Section 3: Interactive Visual Menu (Hamdi Tab Style on Warm Ivory) */
 .menu-section{padding:clamp(3.8rem,7vw,6.2rem) 0}
+.popular-showcase{margin:1.5rem 0 2.75rem;padding:1.5rem;border-radius:var(--radius);background:linear-gradient(145deg,#1d1613 0%,#14110f 100%);color:var(--ivory);border:1px solid var(--line-dark);box-shadow:var(--shadow-dark)}
+.popular-head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:.75rem;margin-bottom:1.25rem}
+.popular-showcase .eyebrow-muted{color:var(--gold)}
+.popular-title{font-family:var(--serif);font-size:clamp(1.75rem,3vw,2.35rem);color:#fff;margin:0}
+.popular-badge{padding:.32rem .85rem;border-radius:999px;font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(200,162,83,.16);color:var(--gold);border:1px solid rgba(200,162,83,.4)}
+.popular-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.popular-grid .menu-card{background:var(--espresso-soft);border-color:var(--line-dark);box-shadow:none}
+.popular-grid .menu-card-body h3{font-size:1.28rem;color:#fff}
+.popular-grid .menu-card-body p{color:var(--muted-light);font-size:.86rem}
+.popular-grid .menu-price{color:var(--gold)}
+.popular-grid .card-order-btn{color:var(--gold)}
+.popular-grid .card-order-btn:hover{border-bottom-color:var(--gold)}
+.menu-card-head{display:flex;justify-content:space-between;align-items:baseline;gap:.65rem}
+.menu-price-wrap{text-align:right;white-space:nowrap}
+.menu-price{font-family:var(--sans);font-size:1.05rem;font-weight:800;color:var(--crimson);letter-spacing:-.01em}
+.menu-price-note{display:block;font-size:.7rem;font-weight:600;color:var(--muted);line-height:1.1}
+.popular-grid .menu-price-note{color:var(--muted-light)}
 .section-head{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;margin-bottom:2rem}
 .head-sub{margin:0;max-width:44ch;color:var(--muted)}
 .menu-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-bottom:1px solid var(--line-light);padding-bottom:.2rem;margin-bottom:1.75rem}
@@ -236,6 +261,10 @@ textarea{resize:vertical;margin-bottom:.75rem}
 .modal-platform:hover{border-color:var(--gold);background:rgba(255,255,255,.1)}
 .modal-plat-left{display:inline-flex;align-items:center;gap:.65rem}
 
+@media(max-width:1080px){
+  .popular-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
 @media(max-width:1024px){
   .story-grid,.reviews-layout,.reserve-visit-grid{grid-template-columns:1fr}
   .frame-interior{transform:none}
@@ -247,6 +276,9 @@ textarea{resize:vertical;margin-bottom:.75rem}
   .top-loc,.top-phone{display:none}
   .main-nav nav{display:none}
   .brand{font-size:1.3rem}
+  .brand-logo-svg{height:38px}
+  .popular-showcase{padding:1.1rem}
+  .popular-grid{grid-template-columns:1fr}
   .nav-cta{display:none}
   .hero{min-height:86svh;padding:5.6rem 0 0}
   .hero-grid{grid-template-columns:1fr;gap:.25rem}

@@ -43,6 +43,9 @@ const copy = {
     menuHeading: "Válogatott Étlap",
     menuIntro: "Frissen készült dürümök, tálak, levesek és török édességek — koppints bármelyik fogásra a gyors rendeléshez.",
     searchMenu: "Keresés az étlapon",
+    popularEyebrow: "KEDVENCEINK · TOP 4",
+    popularHeading: "Legnépszerűbb fogásaink",
+    popularBadge: "★ Vendégkedvenc",
     searchPlaceholder: "Keresés (pl. adana, iskender, baklava)...",
     noDishes: "Nincs találat. Próbálj másik keresést vagy kategóriát.",
     resultCount: (count) => count + " találat",
@@ -95,7 +98,7 @@ const copy = {
     dateMissing: "Válassz dátumot.",
     timeMissing: "Adj meg egy időpontot.",
     past: "Válassz egy jövőbeli időpontot.",
-    filters: ["Összes", "Dürüm és szendvics", "Tálak", "Leves és desszert"],
+    filters: ["Összes", "Nyársak és kebabok", "Döner és szendvics", "Leves és desszert"],
     tags: { popular: "Népszerű", grill: "Grill", veg: "Vega" },
     dockMenu: "Étlap",
     dockOrder: "Rendelés",
@@ -138,6 +141,9 @@ const copy = {
     menuHeading: "Curated Menu",
     menuIntro: "Freshly prepared dürüms, grill platters, soups and traditional Turkish sweets — tap any dish to order.",
     searchMenu: "Search menu",
+    popularEyebrow: "MOST POPULAR · TOP 4",
+    popularHeading: "Guest Favorites",
+    popularBadge: "★ Best Sellers",
     searchPlaceholder: "Search (e.g. adana, iskender, baklava)...",
     noDishes: "No dishes found. Try another search or category.",
     resultCount: (count) => count + (count === 1 ? " dish found" : " dishes found"),
@@ -190,7 +196,7 @@ const copy = {
     dateMissing: "Choose a date.",
     timeMissing: "Enter a time.",
     past: "Choose a future time.",
-    filters: ["All", "Dürüm & Wraps", "Grill Plates", "Soups & Sweets"],
+    filters: ["All", "Skewers & Kebabs", "Döner & Wraps", "Soups & Sweets"],
     tags: { popular: "Popular", grill: "Grill", veg: "Veg" },
     dockMenu: "Menu",
     dockOrder: "Order",
@@ -233,6 +239,9 @@ const copy = {
     menuHeading: "Seçkin Menü",
     menuIntro: "Özenle hazırlanan dürümler, ızgara tabakları, çorbalar ve geleneksel tatlılar — sipariş için dilediğiniz lezzete dokunun.",
     searchMenu: "Menüde ara",
+    popularEyebrow: "EN POPÜLER · TOP 4",
+    popularHeading: "En Çok Tercih Edilenler",
+    popularBadge: "★ Favoriler",
     searchPlaceholder: "Ara (örn. adana, iskender, baklava)...",
     noDishes: "Sonuç bulunamadı. Başka bir arama veya kategori deneyin.",
     resultCount: (count) => count + " lezzet bulundu",
@@ -285,7 +294,7 @@ const copy = {
     dateMissing: "Tarih seçin.",
     timeMissing: "Saat girin.",
     past: "İleri bir tarih/saat seçin.",
-    filters: ["Tümü", "Dürüm ve Sandviç", "Izgara Tabaklar", "Çorba ve Tatlı"],
+    filters: ["Tümü", "Şiş ve Kebaplar", "Döner ve Sandviç", "Çorba ve Tatlı"],
     tags: { popular: "Popüler", grill: "Izgara", veg: "Vejetaryen" },
     dockMenu: "Menü",
     dockOrder: "Sipariş",
@@ -300,52 +309,90 @@ const copy = {
 
 const menu = [
   {
-    category: 1, photo: "adana-durum", tag: "popular",
-    hu: ["Adana dürüm", "Fűszeres, faszénen grillezett Adana kebab friss lepényben."],
-    en: ["Adana dürüm", "Spiced charcoal-grilled Adana kebab wrapped in warm flatbread."],
-    tr: ["Adana dürüm", "Özel baharatlı, közde pişmiş Adana kebap taze lavaşta."],
+    category: 2, photo: "doner-tortilla", tag: "popular", popular: true, price: "2 150 Ft",
+    hu: ["Döner Tortilla", "Ropogósra pirított tortilla friss dönerhússal, salátával és fokhagymás szósszal."],
+    en: ["Döner Tortilla", "Warm toasted tortilla filled with freshly carved döner, crisp lettuce and garlic sauce."],
+    tr: ["Döner Tortilla", "Taze kesilmiş döner, çıtır yeşillik ve özel sos ile kızarmış tortilla dürüm."],
   },
   {
-    category: 1, photo: "gyros-sandwich", tag: "popular",
-    hu: ["Gyros szendvics", "Frissen szeletelt hús ropogós zöldségekkel és szósszal."],
-    en: ["Gyros sandwich", "Freshly carved meat with crisp salad and signature sauce."],
-    tr: ["Döner sandviç", "Taze kesilmiş döner, çıtır yeşillikler ve özel sos ile."],
+    category: 2, photo: "doner-bagett", tag: "popular", popular: true, price: "2 500 Ft",
+    hu: ["Döner Bagett", "Szezámmagos friss bagett szaftos dönerrel, paradicsommal, hagymával és szósszal."],
+    en: ["Döner Baguette", "Crusty sesame baguette packed with succulent döner, fresh tomato, onion and sauce."],
+    tr: ["Döner Baget", "Susamlı çıtır baget ekmeğinde bol döner, domates, soğan ve özel sos."],
+  },
+  {
+    category: 2, photo: "doner-box", tag: "popular", popular: true, price: "2 750 Ft",
+    hu: ["Döner Box", "Star Kebab doboz hasábburgonyával, dönerhússal, lilakáposztával és kétféle szósszal."],
+    en: ["Döner Box", "Signature Star Kebab box loaded with carved döner, crispy fries, red cabbage and sauces."],
+    tr: ["Döner Box", "Star Kebab kutusunda patates kızartması, bol döner, mor lahana ve çift sos."],
+  },
+  {
+    category: 1, photo: "borju-tal", tag: "popular", popular: true, price: "3 900 Ft",
+    hu: ["Borjú tál", "Szeletelt borjú döner tál friss salátával, paradicsommal és meleg pitával."],
+    en: ["Veal Döner Platter", "Generous platter of sliced veal döner with crisp salad, tomato and warm pita."],
+    tr: ["Dana Döner Tabak", "Yaprak dana döner, taze salata, domates ve sıcak pide eşliğinde servis."],
+  },
+  {
+    category: 1, photo: "adana-durum", tag: "grill", price: "5 650 Ft",
+    priceNote: { hu: "+ 50 Ft visszaváltási díj", en: "+ 50 Ft bottle deposit", tr: "+ 50 Ft depozito" },
+    hu: ["Adana kebab Menü", "Kézzel darált, faszénen sült Adana kebab körettel + bármely 0,5 L-es Coca-Cola termék."],
+    en: ["Adana Kebab Menu", "Charcoal-grilled Adana kebab platter with sides + any 0.5L Coca-Cola drink."],
+    tr: ["Adana Kebap Menü", "Közde pişmiş zırh Adana kebap + yanında 0,5L Coca-Cola içecek."],
+  },
+  {
+    category: 1, photo: "mixed-grill", tag: "grill", price: "6 700 Ft",
+    priceNote: { hu: "+ 50 Ft visszaváltási díj", en: "+ 50 Ft bottle deposit", tr: "+ 50 Ft depozito" },
+    hu: ["Vegyes grill tál Menü", "Bőséges faszénen sült húsnyársak és kebab válogatás + bármely 0,5 L-es Coca-Cola termék."],
+    en: ["Mixed Grill Menu", "Platter of charcoal-grilled meat skewers and Adana kebab + any 0.5L Coca-Cola drink."],
+    tr: ["Karışık Izgara Menü", "Közde şiş ve kebap seçkisi, garnitür + 0,5L Coca-Cola içecek."],
   },
   {
     category: 1, photo: "sis-kebab-durum", tag: "grill",
-    hu: ["Şiş kebab dürüm", "Nyárson sült, omlós kebab török lepénybe tekerve."],
-    en: ["Şiş kebab dürüm", "Tender skewered grill kebab wrapped in Turkish flatbread."],
-    tr: ["Şiş kebap dürüm", "Şişte közlenmiş yumuşacık kebap, taze Türk lavaşında."],
+    hu: ["Şiş kebab nyárs (csirke / borjú)", "Pácolt, faszénen grillezett húsnyársak sült paprikával, rizzsel és meleg pitával."],
+    en: ["Şiş Kebab Skewers", "Charcoal-grilled marinated meat skewers served off the spit with rice and warm pita."],
+    tr: ["Şiş Kebap (Tavuk / Dana)", "Özel marine edilmiş közde ızgara şiş kebap, pilav ve sıcak pide ile."],
   },
   {
-    category: 1, photo: "falafel-sandwich", tag: "veg",
-    hu: ["Falafel szendvics", "Ropogós csicseriborsó-falafel friss zöldségekkel."],
-    en: ["Falafel sandwich", "Crispy chickpea falafel served with fresh veggies."],
-    tr: ["Falafel sandviç", "Çıtır nohut köftesi, taze salata ve sos eşliğinde."],
-  },
-  {
-    category: 2, photo: "iskender-kebab", tag: "popular",
+    category: 1, photo: "iskender-kebab", tag: "popular",
     hu: ["İskender kebab", "Szeletelt kebab paradicsomszósszal, rizzsel, joghurttal és pitával."],
     en: ["İskender kebab", "Sliced kebab over pita with rich tomato sauce, rice and yogurt."],
     tr: ["İskender kebap", "Pide üzerinde döner, özel domates sosu, pilav ve yoğurt ile."],
   },
   {
-    category: 2, photo: "mixed-grill", tag: "grill",
-    hu: ["Vegyes grilltál", "Bőséges válogatás faszénen grillezett török húsokból."],
-    en: ["Mixed grill platter", "A generous platter of charcoal-grilled Turkish meats."],
-    tr: ["Karışık ızgara", "Közde pişmiş seçkin Türk ızgara çeşitlerinden bol porsiyon."],
-  },
-  {
-    category: 2, photo: "gyros-plate", tag: null,
+    category: 1, photo: "gyros-plate", tag: null,
     hu: ["Gyros tál", "Bőséges gyros tál körettel és friss salátával."],
     en: ["Gyros plate", "Full plated gyros served with sides and fresh salad."],
     tr: ["Döner porsiyon", "Pilav, patates ve taze salata eşliğinde doyurucu tabak."],
   },
   {
-    category: 2, photo: "falafel-plate", tag: "veg",
+    category: 1, photo: "falafel-plate", tag: "veg",
     hu: ["Falafel tál", "Csicseriborsó-falafel tál friss salátával és szósszal."],
     en: ["Falafel plate", "Crispy chickpea falafel platter with fresh salad and sauce."],
     tr: ["Falafel tabak", "Taze salata ve sos ile servis edilen çıtır falafel porsiyon."],
+  },
+  {
+    category: 2, photo: "adana-durum", tag: "grill",
+    hu: ["Adana dürüm", "Fűszeres, faszénen grillezett Adana kebab friss lepényben."],
+    en: ["Adana dürüm", "Spiced charcoal-grilled Adana kebab wrapped in warm flatbread."],
+    tr: ["Adana dürüm", "Özel baharatlı, közde pişmiş Adana kebap taze lavaşta."],
+  },
+  {
+    category: 2, photo: "sis-kebab-durum", tag: "grill",
+    hu: ["Şiş kebab dürüm", "Nyárson sült, omlós kebab török lepénybe tekerve."],
+    en: ["Şiş kebab dürüm", "Tender skewered grill kebab wrapped in Turkish flatbread."],
+    tr: ["Şiş kebap dürüm", "Şişte közlenmiş yumuşacık kebap, taze Türk lavaşında."],
+  },
+  {
+    category: 2, photo: "gyros-sandwich", tag: null,
+    hu: ["Gyros szendvics", "Frissen szeletelt hús ropogós zöldségekkel és szósszal."],
+    en: ["Gyros sandwich", "Freshly carved meat with crisp salad and signature sauce."],
+    tr: ["Döner sandviç", "Taze kesilmiş döner, çıtır yeşillikler ve özel sos ile."],
+  },
+  {
+    category: 2, photo: "falafel-sandwich", tag: "veg",
+    hu: ["Falafel szendvics", "Ropogós csicseriborsó-falafel friss zöldségekkel."],
+    en: ["Falafel sandwich", "Crispy chickpea falafel served with fresh veggies."],
+    tr: ["Falafel sandviç", "Çıtır nohut köftesi, taze salata ve sos eşliğinde."],
   },
   {
     category: 3, photo: "lentil-soup", tag: "veg",
@@ -461,12 +508,76 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !orderModal.hidden) closeOrderModal();
 });
 
+function buildMenuCard(item) {
+  const row = document.createElement("li");
+  row.className = "menu-card";
+
+  const media = document.createElement("div");
+  media.className = "menu-card-media";
+  const photo = document.createElement("img");
+  photo.alt = item[language][0];
+  photo.width = 800;
+  photo.height = 533;
+  photo.loading = "lazy";
+  photo.decoding = "async";
+  photo.src = "assets/menu/" + item.photo + ".webp?v=6";
+  media.append(photo);
+
+  if (item.tag && text().tags[item.tag]) {
+    const badge = document.createElement("span");
+    badge.className = "menu-tag " + item.tag;
+    badge.textContent = text().tags[item.tag];
+    media.append(badge);
+  }
+
+  const body = document.createElement("div");
+  body.className = "menu-card-body";
+  const head = document.createElement("div");
+  head.className = "menu-card-head";
+  const title = document.createElement("h3");
+  const description = document.createElement("p");
+  [title.textContent, description.textContent] = item[language];
+  head.append(title);
+
+  if (item.price) {
+    const priceWrap = document.createElement("div");
+    priceWrap.className = "menu-price-wrap";
+    const priceEl = document.createElement("span");
+    priceEl.className = "menu-price";
+    priceEl.textContent = item.price;
+    priceWrap.append(priceEl);
+    if (item.priceNote && item.priceNote[language]) {
+      const noteEl = document.createElement("small");
+      noteEl.className = "menu-price-note";
+      noteEl.textContent = item.priceNote[language];
+      priceWrap.append(noteEl);
+    }
+    head.append(priceWrap);
+  }
+
+  const orderBtn = document.createElement("button");
+  orderBtn.type = "button";
+  orderBtn.className = "card-order-btn";
+  orderBtn.textContent = text().cardOrderBtn;
+  orderBtn.addEventListener("click", () => openOrderModal(item[language][0]));
+
+  body.append(head, description, orderBtn);
+  row.append(media, body);
+  return row;
+}
+
 function renderMenu() {
   filterButtons.forEach((button, index) => {
     button.textContent = text().filters[index];
     button.setAttribute("aria-pressed", index === activeCategory);
     button.setAttribute("aria-selected", index === activeCategory);
   });
+
+  const popularList = byId("popular-dishes");
+  if (popularList) {
+    popularList.replaceChildren(...menu.filter((item) => item.popular).map(buildMenuCard));
+  }
+
   const normalize = (value) => value.normalize("NFD").replace(/\p{Mark}/gu, "").toLowerCase();
   const query = normalize(search.value.trim());
   const items = menu.filter((item) => {
@@ -477,44 +588,7 @@ function renderMenu() {
   status.hidden = !query;
   status.textContent = items.length ? text().resultCount(items.length) : text().noDishes;
 
-  byId("dishes").replaceChildren(...items.map((item) => {
-    const row = document.createElement("li");
-    row.className = "menu-card";
-
-    const media = document.createElement("div");
-    media.className = "menu-card-media";
-    const photo = document.createElement("img");
-    photo.alt = item[language][0];
-    photo.width = 800;
-    photo.height = 533;
-    photo.loading = "lazy";
-    photo.decoding = "async";
-    photo.src = "assets/menu/" + item.photo + ".webp?v=5";
-    media.append(photo);
-
-    if (item.tag && text().tags[item.tag]) {
-      const badge = document.createElement("span");
-      badge.className = "menu-tag " + item.tag;
-      badge.textContent = text().tags[item.tag];
-      media.append(badge);
-    }
-
-    const body = document.createElement("div");
-    body.className = "menu-card-body";
-    const title = document.createElement("h3");
-    const description = document.createElement("p");
-    [title.textContent, description.textContent] = item[language];
-
-    const orderBtn = document.createElement("button");
-    orderBtn.type = "button";
-    orderBtn.className = "card-order-btn";
-    orderBtn.textContent = text().cardOrderBtn;
-    orderBtn.addEventListener("click", () => openOrderModal(item[language][0]));
-
-    body.append(title, description, orderBtn);
-    row.append(media, body);
-    return row;
-  }));
+  byId("dishes").replaceChildren(...items.map(buildMenuCard));
 }
 
 function getLocale() {

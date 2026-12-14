@@ -43,8 +43,22 @@
 
   <div class="main-nav">
     <a class="brand" href="#main" aria-label="Star Kebab">
-      <span class="brand-star" aria-hidden="true">★</span>
-      <span>STAR KEBAB</span>
+      <svg class="brand-logo-svg" viewBox="0 0 220 96" width="124" height="54" aria-hidden="true">
+        <defs>
+          <linearGradient id="starGoldH" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f7e3a1"/>
+            <stop offset="45%" stop-color="#d4a64a"/>
+            <stop offset="75%" stop-color="#9e6d1f"/>
+            <stop offset="100%" stop-color="#f3d684"/>
+          </linearGradient>
+        </defs>
+        <polygon points="110,4 115,17 129,17 118,25 122,38 110,30 98,38 102,25 91,17 105,17" fill="none" stroke="url(#starGoldH)" stroke-width="2.5" stroke-linejoin="round"/>
+        <text x="110" y="66" text-anchor="middle" fill="url(#starGoldH)" font-family="'Cormorant Garamond',Georgia,serif" font-size="40" font-weight="700" letter-spacing="4">STAR</text>
+        <text x="112" y="83" text-anchor="middle" fill="#f6f0e6" font-family="'Plus Jakarta Sans',sans-serif" font-size="14" font-weight="700" letter-spacing="8">KEBAB</text>
+        <line x1="36" y1="91" x2="96" y2="91" stroke="url(#starGoldH)" stroke-width="1.2" opacity=".75"/>
+        <polygon points="110,87 111.4,90.4 115,90.6 112.2,92.8 113.1,96.2 110,94.2 106.9,96.2 107.8,92.8 105,90.6 108.6,90.4" fill="url(#starGoldH)"/>
+        <line x1="124" y1="91" x2="184" y2="91" stroke="url(#starGoldH)" stroke-width="1.2" opacity=".75"/>
+      </svg>
     </a>
     <nav aria-label="Star Kebab">
       <a href="#menu" data-copy="menu">Étlap</a>
@@ -76,7 +90,17 @@
         </div>
 
         <ul class="hero-trust" aria-label="Highlights">
-          <li data-copy="badgeHalal">100% Halal Faszén Grill</li>
+          <li class="hero-halal-item">
+            <span class="halal-seal" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="32" height="32">
+                <circle cx="32" cy="32" r="29" fill="#14532d" stroke="#d4af37" stroke-width="2.5"/>
+                <circle cx="32" cy="32" r="23.5" fill="none" stroke="rgba(247,227,161,.45)" stroke-width="1" stroke-dasharray="2.4 2"/>
+                <text x="32" y="31" text-anchor="middle" fill="#f7e3a1" font-family="serif" font-size="14" font-weight="700">حلال</text>
+                <text x="32" y="45" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="7.5" font-weight="800" letter-spacing="1.1">HALAL</text>
+              </svg>
+            </span>
+            <span data-copy="badgeHalal">100% Halal Faszén Grill</span>
+          </li>
           <li data-copy="badgeLate">Mindennap 09:00–05:00</li>
           <li><span class="gold-star" aria-hidden="true">★</span> 4.0 · <span data-copy="reviewsSummaryShort">5 184 Google-vélemény</span></li>
         </ul>
@@ -115,8 +139,15 @@
             <strong>5 184+</strong>
             <span data-copy="statReviews">Google-értékelés</span>
           </div>
-          <div class="stat-box">
-            <strong>100% Halal</strong>
+          <div class="stat-box stat-halal">
+            <div class="stat-halal-row">
+              <svg class="halal-seal-sm" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
+                <circle cx="32" cy="32" r="29" fill="#14532d" stroke="#d4af37" stroke-width="2.5"/>
+                <text x="32" y="31" text-anchor="middle" fill="#f7e3a1" font-family="serif" font-size="14" font-weight="700">حلال</text>
+                <text x="32" y="45" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="7.5" font-weight="800" letter-spacing="1.1">HALAL</text>
+              </svg>
+              <strong>100% Halal</strong>
+            </div>
             <span data-copy="statQuality">Friss alapanyagok</span>
           </div>
         </div>
@@ -132,6 +163,17 @@
           <h2 data-copy="menuHeading">Válogatott Étlap</h2>
         </div>
         <p class="head-sub" data-copy="menuIntro">Frissen készült dürümök, tálak, levesek és török édességek — koppints bármelyik fogásra a gyors rendeléshez.</p>
+      </div>
+
+      <div class="popular-showcase" aria-labelledby="popular-heading">
+        <div class="popular-head">
+          <div>
+            <p class="eyebrow-muted" data-copy="popularEyebrow">KEDVENCEINK · TOP 4</p>
+            <h3 id="popular-heading" class="popular-title" data-copy="popularHeading">Legnépszerűbb fogásaink</h3>
+          </div>
+          <span class="popular-badge" data-copy="popularBadge">★ Vendégkedvenc</span>
+        </div>
+        <ul class="popular-grid" id="popular-dishes"></ul>
       </div>
 
       <div class="menu-toolbar">
@@ -278,7 +320,34 @@
 
 <footer class="site-footer section-dark">
   <div class="container footer-inner">
-    <a class="brand" href="#main"><span class="brand-star" aria-hidden="true">★</span><span>STAR KEBAB</span></a>
+    <div class="footer-brand-group">
+      <a class="brand" href="#main" aria-label="Star Kebab">
+        <svg class="brand-logo-svg" viewBox="0 0 220 96" width="110" height="48" aria-hidden="true">
+          <defs>
+            <linearGradient id="starGoldF" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f7e3a1"/>
+              <stop offset="45%" stop-color="#d4a64a"/>
+              <stop offset="75%" stop-color="#9e6d1f"/>
+              <stop offset="100%" stop-color="#f3d684"/>
+            </linearGradient>
+          </defs>
+          <polygon points="110,4 115,17 129,17 118,25 122,38 110,30 98,38 102,25 91,17 105,17" fill="none" stroke="url(#starGoldF)" stroke-width="2.5" stroke-linejoin="round"/>
+          <text x="110" y="66" text-anchor="middle" fill="url(#starGoldF)" font-family="'Cormorant Garamond',Georgia,serif" font-size="40" font-weight="700" letter-spacing="4">STAR</text>
+          <text x="112" y="83" text-anchor="middle" fill="#f6f0e6" font-family="'Plus Jakarta Sans',sans-serif" font-size="14" font-weight="700" letter-spacing="8">KEBAB</text>
+          <line x1="36" y1="91" x2="96" y2="91" stroke="url(#starGoldF)" stroke-width="1.2" opacity=".75"/>
+          <polygon points="110,87 111.4,90.4 115,90.6 112.2,92.8 113.1,96.2 110,94.2 106.9,96.2 107.8,92.8 105,90.6 108.6,90.4" fill="url(#starGoldF)"/>
+          <line x1="124" y1="91" x2="184" y2="91" stroke="url(#starGoldF)" stroke-width="1.2" opacity=".75"/>
+        </svg>
+      </a>
+      <span class="footer-halal-pill">
+        <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+          <circle cx="32" cy="32" r="29" fill="#14532d" stroke="#d4af37" stroke-width="2.5"/>
+          <text x="32" y="31" text-anchor="middle" fill="#f7e3a1" font-family="serif" font-size="14" font-weight="700">حلال</text>
+          <text x="32" y="45" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="7.5" font-weight="800" letter-spacing="1.1">HALAL</text>
+        </svg>
+        <span>100% Halal</span>
+      </span>
+    </div>
     <small data-copy="demo">Bemutató weboldal · Star Kebab Nyugati · 1066 Budapest, Teréz körút 62</small>
   </div>
 </footer>
