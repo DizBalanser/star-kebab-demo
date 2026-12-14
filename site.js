@@ -3,7 +3,7 @@
 const restaurant = {
   phone: "+36 70 607 0761",
   directions: "https://www.google.com/maps/dir/?api=1&destination=47.509586%2C19.0568411",
-  whatsapp: null,
+  whatsapp: "36706070761",
   foodora: "https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62",
   place: "https://www.google.com/maps?cid=11453499582658928041",
   reviews: "https://www.google.com/maps/place/Star+Kebab+T%C3%B6r%C3%B6k+%C3%89tterem/@47.509586,19.0568411,17z/data=!4m8!3m7!1s0x4741dc0d3fbd580b:0x9ef3012feb785da9!8m2!3d47.509586!4d19.0568411!9m1!1b1!16s%2Fg%2F1tjdvpg4",
@@ -31,11 +31,13 @@ const copy = {
     closedNow: "Nyitás: 09:00",
     facade: "Bejárat · Teréz körút 62",
     facadeAlt: "A Star Kebab Grill bejárata a Teréz körúton",
-    interior: "Tágas vendégtér",
-    interiorAlt: "A nyugati Star Kebab étterem vendégtere",
+    interior: "Fő vendégtér",
+    interiorAlt: "A nyugati Star Kebab tágas fő vendégtere",
+    cabin: "Privát terem társaságoknak",
+    cabinAlt: "A Star Kebab privát különterme baráti társaságoknak és rendezvényekre",
     storyEyebrow: "ISZTAMBUL ÍZEI A NYUGATINÁL",
     storyTitle: "Hagyományos török vendégszeretet, frissen a grillről.",
-    storyText: "Két percre a Nyugati pályaudvartól, tágas, elegáns vendégtérrel és nyitott grillkonyhával várunk reggeltől egészen hajnal öt óráig — akár egy gyors dürümre, akár bőséges İskender vacsorára érkezel.",
+    storyText: "Két percre a Nyugati pályaudvartól tágas fő vendégtérrel, nagy társaságoknak szóló privát teremmel és nyitott grillkonyhával várunk reggeltől egészen hajnal öt óráig.",
     statHours: "Mindennap nyitva",
     statReviews: "Google-értékelés",
     statQuality: "Friss alapanyagok",
@@ -79,9 +81,11 @@ const copy = {
     date: "Dátum",
     time: "Időpont",
     guests: "Vendégek",
-    availability: "Az asztal elérhetőségét az étterem tudja megerősíteni.",
-    prepare: "Kérés előkészítése",
-    prepared: "Demó · A kérés szövege elkészült.",
+    areaLabel: "Terem",
+    areaOptions: { main: "Fő vendégtér", cabin: "Privát terem (társaságoknak)" },
+    availability: "A gombra kattintva közvetlenül megnyílik az előre kitöltött török nyelvű WhatsApp-üzenet.",
+    prepare: "Foglalás WhatsAppon",
+    prepared: "A török nyelvű WhatsApp foglalási üzenet elkészült.",
     requestLabel: "Foglalási kérés",
     copyRequest: "Kérés másolása",
     whatsapp: "Megnyitás WhatsAppban",
@@ -129,11 +133,13 @@ const copy = {
     closedNow: "Opens at 09:00",
     facade: "Entrance · Teréz körút 62",
     facadeAlt: "Star Kebab Grill entrance on Teréz körút",
-    interior: "Spacious Dining Room",
-    interiorAlt: "The dining room at Star Kebab Nyugati",
+    interior: "Main Dining Hall",
+    interiorAlt: "The spacious main dining room at Star Kebab Nyugati",
+    cabin: "Private Group Room",
+    cabinAlt: "Star Kebab private room for groups and celebrations",
     storyEyebrow: "TASTE OF ISTANBUL AT NYUGATI",
     storyTitle: "Traditional Turkish hospitality, fresh off the charcoal grill.",
-    storyText: "Two minutes from Nyugati Railway Station, we welcome you in our spacious dining room from morning until 5 AM — whether you stop by for a quick dürüm or a full İskender dinner.",
+    storyText: "Two minutes from Nyugati Railway Station, we welcome you with our spacious main dining room and a dedicated private hall for larger groups until 5 AM.",
     statHours: "Open every day",
     statReviews: "Google reviews",
     statQuality: "Fresh daily prep",
@@ -177,9 +183,11 @@ const copy = {
     date: "Date",
     time: "Time",
     guests: "Guests",
-    availability: "The restaurant can confirm table availability.",
-    prepare: "Prepare request",
-    prepared: "Demo · Your request text is ready.",
+    areaLabel: "Seating Area",
+    areaOptions: { main: "Main Dining Hall", cabin: "Private Group Room" },
+    availability: "Clicking Book opens WhatsApp directly with a ready-to-send Turkish reservation message.",
+    prepare: "Book via WhatsApp",
+    prepared: "Your Turkish WhatsApp reservation message is ready.",
     requestLabel: "Table request",
     copyRequest: "Copy request",
     whatsapp: "Open in WhatsApp",
@@ -227,11 +235,13 @@ const copy = {
     closedNow: "Açılış: 09:00",
     facade: "Giriş · Teréz körút 62",
     facadeAlt: "Star Kebab Grill Teréz körút girişi",
-    interior: "Geniş Salon",
-    interiorAlt: "Star Kebab Nyugati yemek salonu",
+    interior: "Ana Salon",
+    interiorAlt: "Star Kebab Nyugati geniş ana yemek salonu",
+    cabin: "Özel Grup Salonu",
+    cabinAlt: "Kalabalık gruplar ve etkinlikler için özel Star Kebab salonu",
     storyEyebrow: "NYUGATI'DE İSTANBUL LEZZETİ",
     storyTitle: "Geleneksel Türk misafirperverliği, ocakbaşından taze lezzetler.",
-    storyText: "Nyugati İstasyonu'na iki dakika mesafede, ferah salonumuz ve açık ızgara mutfağımızla sabahtan sabaha karşı beşe kadar hizmetinizdeyiz — ister hızlı bir dürüm ister doyurucu bir İskender akşamı için.",
+    storyText: "Nyugati İstasyonu'na iki dakika mesafede, ferah ana salonumuz, kalabalık gruplara özel salonumuz ve açık ızgara mutfağımızla sabah beşe kadar hizmetinizdeyiz.",
     statHours: "Her gün açık",
     statReviews: "Google yorumu",
     statQuality: "Günlük taze hazırlık",
@@ -275,9 +285,11 @@ const copy = {
     date: "Tarih",
     time: "Saat",
     guests: "Kişi",
-    availability: "Masa müsaitliğini restoran onaylayabilir.",
-    prepare: "Mesajı hazırla",
-    prepared: "Demo · Rezervasyon mesajınız hazır.",
+    areaLabel: "Bölüm",
+    areaOptions: { main: "Ana Salon", cabin: "Özel Grup Salonu" },
+    availability: "Butona tıkladığınızda Türkçe rezervasyon mesajıyla doğrudan WhatsApp açılır.",
+    prepare: "WhatsApp ile Rezervasyon",
+    prepared: "Türkçe WhatsApp rezervasyon mesajınız hazır.",
     requestLabel: "Rezervasyon mesajı",
     copyRequest: "Mesajı kopyala",
     whatsapp: "WhatsApp'ta Aç",
@@ -303,7 +315,7 @@ const copy = {
     modalEyebrow: "HIZLI SİPARİŞ",
     modalTitle: "Sipariş yöntemini seç",
     modalSubtitle: "Tercih ettiğin platformu seç — seni doğrudan Star Kebab Nyugati sayfasına yönlendirelim.",
-    message: (date, time, guests) => `Merhaba! ${date} tarihinde saat ${time} için ${guests} kişilik masa müsaitliği sormak istiyorum. Teşekkürler!`,
+    message: (date, time, guests, areaName = "Ana Salon") => `Merhaba! Star Kebab Nyugati için ${date} tarihinde saat ${time}'de ${guests} kişilik (${areaName}) masa rezervasyonu yapmak istiyorum. Teşekkürler!`,
   },
 };
 
@@ -425,6 +437,7 @@ const headerWrap = byId("site-header");
 const date = byId("date");
 const time = byId("time");
 const guests = byId("guests");
+const area = byId("area");
 const form = byId("booking");
 const request = byId("request");
 const search = byId("menu-search");
@@ -442,7 +455,9 @@ let prepared = false;
 let selectedDishName = "";
 const text = () => copy[language];
 
-for (let count = 1; count <= 12; count += 1) guests.add(new Option(count, count, count === 2, count === 2));
+for (const count of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 20, 25, 30]) {
+  guests.add(new Option(count, count, count === 2, count === 2));
+}
 document.querySelectorAll("[data-map]").forEach((link) => { link.href = restaurant.directions; });
 document.querySelectorAll("[data-foodora]").forEach((link) => { link.href = restaurant.foodora; });
 document.querySelectorAll("[data-tel]").forEach((link) => { link.href = "tel:" + restaurant.phone.replaceAll(" ", ""); });
@@ -623,16 +638,19 @@ function validate() {
 }
 
 function showRequest() {
-  const displayDate = new Intl.DateTimeFormat(getLocale(), {
+  const displayDate = new Intl.DateTimeFormat("tr-TR", {
     dateStyle: "long", timeZone: "UTC",
   }).format(new Date(date.value + "T12:00:00Z"));
-  request.value = text().message(displayDate, time.value, guests.value);
+  const areaTr = area && area.value === "cabin" ? copy.tr.areaOptions.cabin : copy.tr.areaOptions.main;
+  request.value = copy.tr.message(displayDate, time.value, guests.value, areaTr);
+  const whatsappUrl = "https://wa.me/" + restaurant.whatsapp + "?text=" + encodeURIComponent(request.value);
   const whatsapp = byId("whatsapp");
   if (restaurant.whatsapp) {
-    whatsapp.href = "https://wa.me/" + restaurant.whatsapp + "?text=" + encodeURIComponent(request.value);
+    whatsapp.href = whatsappUrl;
     whatsapp.hidden = false;
   }
   byId("result").hidden = false;
+  return whatsappUrl;
 }
 
 function renderLanguage() {
@@ -655,6 +673,13 @@ function renderLanguage() {
   }
   byId("request-status").textContent = "";
   byId("address-status").textContent = "";
+  if (area) {
+    const selectedArea = area.value || "main";
+    area.replaceChildren(
+      new Option(text().areaOptions.main, "main", selectedArea === "main", selectedArea === "main"),
+      new Option(text().areaOptions.cabin, "cabin", selectedArea === "cabin", selectedArea === "cabin"),
+    );
+  }
   updateOpenStatus();
   renderMenu();
   renderReviews();
@@ -676,8 +701,11 @@ form.addEventListener("submit", (event) => {
     return;
   }
   prepared = true;
-  showRequest();
+  const whatsappUrl = showRequest();
   request.focus();
+  if (whatsappUrl) {
+    window.open(whatsappUrl, "_blank", "noopener");
+  }
 });
 
 form.addEventListener("input", () => {

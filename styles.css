@@ -119,11 +119,12 @@ h3{font-size:1.5rem;line-height:1.15}
 /* Section 2: Atmosphere & Real Budapest Photos (Kaşıbeyaz / Hamdi Dark Split) */
 .story{padding:clamp(3.8rem,7vw,6.5rem) 0;border-bottom:1px solid var(--line-dark)}
 .story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
-.story-media{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:end}
+.story-media{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.95rem;align-items:stretch}
 .story-media figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line-dark);box-shadow:var(--shadow-dark);background:var(--espresso-soft)}
-.frame-facade img{width:100%;height:330px;object-fit:cover;display:block}
-.frame-interior{transform:translateY(-1.25rem)}
-.frame-interior img{width:100%;height:370px;object-fit:cover;object-position:center 35%;display:block}
+.frame-facade{grid-column:1 / -1}
+.frame-facade img{width:100%;height:255px;object-fit:cover;display:block}
+.frame-interior{transform:none}
+.frame-interior img,.frame-cabin img{width:100%;height:215px;object-fit:cover;object-position:center;display:block}
 .story-media figcaption{padding:.6rem .85rem;font-size:.78rem;font-weight:600;color:var(--muted-light);background:var(--espresso-soft)}
 .story-lead{color:var(--muted-light);margin:1.15rem 0 2rem;max-width:50ch}
 .stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;border-top:1px solid var(--line-dark);padding-top:1.35rem}
@@ -219,7 +220,7 @@ h3{font-size:1.5rem;line-height:1.15}
 .card-heading{font-family:var(--serif);font-size:clamp(1.75rem,3vw,2.25rem);margin:0 0 .5rem}
 .card-heading.light{color:#fff}
 .card-sub{margin:0 0 1.25rem;color:var(--muted);font-size:.94rem}
-.form-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
 label{display:block;font-weight:700;font-size:.85rem;min-width:0}
 input,select,textarea{display:block;width:100%;min-width:0;min-height:44px;background:#fff;border:1px solid #cdbda8;border-radius:10px;padding:.55rem .7rem;margin:.28rem 0 0}
 textarea{resize:vertical;margin-bottom:.75rem}
@@ -290,7 +291,7 @@ textarea{resize:vertical;margin-bottom:.75rem}
   .hero-chef{justify-self:center}
   .hero-chef img{width:min(74vw,295px)}
   .story-media{grid-template-columns:1fr}
-  .frame-facade img,.frame-interior img{height:240px}
+  .frame-facade img,.frame-interior img,.frame-cabin img{height:220px}
   .stat-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
   .stat-box strong{font-size:1.35rem}
   .section-head{flex-direction:column;align-items:start}

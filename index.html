@@ -120,8 +120,12 @@
           <figcaption data-copy="facade">Bejárat · Teréz körút 62</figcaption>
         </figure>
         <figure class="frame-interior">
-          <img src="assets/interior.webp" width="720" height="960" loading="lazy" alt="A nyugati Star Kebab étterem vendégtere" data-alt="interiorAlt">
-          <figcaption data-copy="interior">Tágas vendégtér</figcaption>
+          <img src="assets/interior.webp?v=2" width="960" height="720" loading="lazy" alt="A nyugati Star Kebab tágas fő vendégtere" data-alt="interiorAlt">
+          <figcaption data-copy="interior">Fő vendégtér</figcaption>
+        </figure>
+        <figure class="frame-cabin">
+          <img src="assets/cabin.webp?v=1" width="960" height="720" loading="lazy" alt="A Star Kebab privát különterme baráti társaságoknak és rendezvényekre" data-alt="cabinAlt">
+          <figcaption data-copy="cabin">Privát terem társaságoknak</figcaption>
         </figure>
       </div>
 
@@ -280,10 +284,11 @@
               <label><span data-copy="date">Dátum</span><input type="date" id="date" required><small id="date-error" class="error"></small></label>
               <label><span data-copy="time">Időpont</span><input type="time" id="time" required><small id="time-error" class="error"></small></label>
               <label><span data-copy="guests">Vendégek</span><select id="guests" required></select></label>
+              <label><span data-copy="areaLabel">Terem</span><select id="area" required></select></label>
             </div>
-            <p class="form-note" data-copy="availability">Az asztal elérhetőségét az étterem tudja megerősíteni.</p>
+            <p class="form-note" data-copy="availability">A foglalás gombra kattintva közvetlenül megnyílik a török nyelvű WhatsApp-üzenet.</p>
             <div class="form-actions">
-              <button class="btn-gold" type="submit" data-copy="prepare">Kérés előkészítése</button>
+              <button class="btn-gold" type="submit" data-copy="prepare">Foglalás WhatsAppon</button>
               <a class="btn-ink-outline" data-tel data-copy="call">Étterem hívása</a>
             </div>
             <div class="result" id="result" hidden>
