@@ -1,7 +1,7 @@
 "use strict";
 
 const restaurant = {
-  phone: "+36 70 390 7626",
+  phone: "+36 70 607 0761",
   directions: "https://www.google.com/maps/dir/?api=1&destination=47.509586%2C19.0568411",
   whatsapp: null,
   foodora: "https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62",
