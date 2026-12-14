@@ -12,7 +12,6 @@ const restaurant = {
 
 const copy = {
   hu: {
-    demoTag: "DEMO",
     skip: "Ugrás a tartalomhoz",
     menu: "Étlap",
     delivery: "Rendelés",
@@ -96,7 +95,7 @@ const copy = {
     directions: "Útvonal tervezése",
     copyAddress: "Cím másolása",
     checkHours: "Aktuális nyitvatartás a Google Térképen →",
-    demo: "Bemutató weboldal · Star Kebab Nyugati · 1066 Budapest, Teréz körút 62",
+    demo: "© 2026 Star Kebab Török Étterem · 1066 Budapest, Teréz körút 62",
     copied: "Másolva.",
     selectText: "A kijelölt szöveg kézzel is másolható.",
     dateMissing: "Válassz dátumot.",
@@ -114,7 +113,6 @@ const copy = {
     message: (date, time, guests) => `Üdvözlöm! Szeretnék érdeklődni asztalfoglalásról a nyugati Star Kebabban. Dátum: ${date}, időpont: ${time}, létszám: ${guests} fő. Köszönöm!`,
   },
   en: {
-    demoTag: "DEMO",
     skip: "Skip to content",
     menu: "Menu",
     delivery: "Order",
@@ -198,7 +196,7 @@ const copy = {
     directions: "Get Directions",
     copyAddress: "Copy Address",
     checkHours: "Check current hours on Google Maps →",
-    demo: "Demo website · Star Kebab Nyugati · 1066 Budapest, Teréz körút 62",
+    demo: "© 2026 Star Kebab Turkish Restaurant · 1066 Budapest, Teréz körút 62",
     copied: "Copied.",
     selectText: "You can copy the selected text manually.",
     dateMissing: "Choose a date.",
@@ -216,7 +214,6 @@ const copy = {
     message: (date, time, guests) => `Hello! I'd like to ask about booking a table at Star Kebab Nyugati on ${date} at ${time} for ${guests}. Thank you!`,
   },
   tr: {
-    demoTag: "DEMO",
     skip: "İçeriğe geç",
     menu: "Menü",
     delivery: "Sipariş",
@@ -300,7 +297,7 @@ const copy = {
     directions: "Yol Tarifi Al",
     copyAddress: "Adresi Kopyala",
     checkHours: "Google Haritalar'da güncel saatler →",
-    demo: "Demo web sitesi · Star Kebab Nyugati · 1066 Budapeşte, Teréz körút 62",
+    demo: "© 2026 Star Kebab Türk Restoranı · 1066 Budapeşte, Teréz körút 62",
     copied: "Kopyalandı.",
     selectText: "Seçili metni manuel kopyalayabilirsiniz.",
     dateMissing: "Tarih seçin.",
