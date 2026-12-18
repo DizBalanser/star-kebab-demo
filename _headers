@@ -1,0 +1,5 @@
+https://starkebabetterem.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+/assets/*
+  Cache-Control: public, max-age=604800, immutable
