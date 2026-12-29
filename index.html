@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Star Kebab Török Étterem Budapesten, a Nyugati pályaudvarnál (Teréz körút 62). 100% Halal faszénen sült Adana kebab, İskender, döner és friss grillételek mindennap 09:00–05:00-ig. Asztalfoglalás és házhozszállítás.">
+<meta name="description" content="Star Kebab Török Étterem Budapesten, a Nyugati pályaudvarnál (Teréz körút 62). 100% Halal faszénen sült Adana kebab, İskender, döner és friss grillételek mindennap 09:00–05:00-ig. Házhozszállítás és személyes látogatás.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#14110f">
 <title>Star Kebab Török Étterem Budapest · Halal Grill, Adana &amp; Döner · Nyugati</title>
@@ -14,7 +14,7 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="tr_TR">
 <meta property="og:title" content="Star Kebab Török Étterem Budapest · Halal Grill, Adana &amp; Döner · Nyugati">
-<meta property="og:description" content="100% Halal faszénen sült Adana kebab, döner tálak és İskender a Nyugatinál (Teréz körút 62) — mindennap 09:00–05:00. Asztalfoglalás és rendelés egy kattintással.">
+<meta property="og:description" content="100% Halal faszénen sült Adana kebab, döner tálak és İskender a Nyugatinál (Teréz körút 62) — mindennap 09:00–05:00. Online rendelés Wolton és foodorán egy kattintással.">
 <meta property="og:image" content="https://starkebabetterem.hu/assets/food.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="800">
@@ -40,13 +40,12 @@
     "https://starkebabetterem.hu/assets/interior.webp",
     "https://starkebabetterem.hu/assets/cabin.webp"
   ],
-  "telephone": "+36706070761",
   "servesCuisine": ["Turkish", "Halal", "Kebab", "Grill", "Török étterem"],
   "priceRange": "$$",
   "currenciesAccepted": "HUF",
   "paymentAccepted": "Cash, Credit Card",
   "smokingAllowed": false,
-  "acceptsReservations": true,
+  "acceptsReservations": false,
   "hasMenu": {
     "@type": "Menu",
     "name": "Star Kebab Étlap",
@@ -140,8 +139,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261218">
-<script defer src="site.js?v=20261218"></script>
+<link rel="stylesheet" href="styles.css?v=20261229">
+<script defer src="site.js?v=20261229"></script>
 </head>
 <body>
 <a class="skip" href="#main" data-copy="skip">Ugrás a tartalomhoz</a>
@@ -155,7 +154,6 @@
           <span class="status-dot" aria-hidden="true"></span>
           <span id="open-status-text">Nyitva · 05:00-ig</span>
         </span>
-        <a class="top-phone" data-tel data-phone>+36 70 607 0761</a>
       </div>
       <div class="top-right">
         <div class="languages" aria-label="Language">
@@ -189,7 +187,6 @@
     <nav aria-label="Star Kebab">
       <a href="#menu" data-copy="menu">Étlap</a>
       <a href="#delivery" data-copy="delivery">Rendelés</a>
-      <a href="#reserve" data-copy="reserve">Foglalás</a>
       <a href="#visit" data-copy="location">Elérhetőség</a>
     </nav>
     <button type="button" class="btn-gold nav-cta" data-open-order data-copy="orderOnline">Online rendelés</button>
@@ -212,7 +209,6 @@
         <div class="hero-ctas">
           <button type="button" class="btn-gold lg" data-open-order data-copy="orderDelivery">Házhozszállítás</button>
           <a class="btn-glass lg" href="#menu" data-copy="exploreMenu">Étlap felfedezése</a>
-          <a class="btn-glass lg hero-phone-btn" data-tel><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span data-phone>+36 70 607 0761</span></a>
         </div>
 
         <ul class="hero-trust" aria-label="Highlights">
@@ -317,7 +313,7 @@
       <p id="menu-status" class="form-note" role="status" hidden></p>
       <ul class="menu-grid" id="dishes"></ul>
       <noscript>
-        <p><strong>Star Kebab Török Étterem Étlap (1066 Budapest, Teréz körút 62, Tel: +36 70 607 0761):</strong> Döner Tortilla (2 150 Ft), Döner Bagett (2 500 Ft), Döner Box (2 750 Ft), Borjú tál (3 900 Ft), Adana kebab Menü (5 650 Ft), Vegyes grill tál Menü (6 700 Ft), Şiş kebab nyárs, İskender kebab, Gyros tál, Falafel tál, Lencseleves, Gulyásleves, Baklava, Sütlaç.</p>
+        <p><strong>Star Kebab Török Étterem Étlap (1066 Budapest, Teréz körút 62):</strong> Döner Tortilla (2 150 Ft), Döner Bagett (2 500 Ft), Döner Box (2 750 Ft), Borjú tál (3 900 Ft), Adana kebab Menü (5 650 Ft), Vegyes grill tál Menü (6 700 Ft), Şiş kebab nyárs, İskender kebab, Gyros tál, Falafel tál, Lencseleves, Gulyásleves, Baklava, Sütlaç.</p>
       </noscript>
 
       <div class="menu-bottom">
@@ -331,7 +327,7 @@
       <div class="delivery-head">
         <p class="eyebrow-gold" data-copy="deliveryEyebrow">KÉNYELMES RENDELÉS</p>
         <h2 data-copy="deliveryTitle">Rendelj házhoz vagy elvitelre</h2>
-        <p class="delivery-sub" data-copy="deliveryIntro">Válaszd a kedvenc futárplatformod az azonnali rendeléshez, vagy hívj minket közvetlenül friss elvitelhez.</p>
+        <p class="delivery-sub" data-copy="deliveryIntro">Válaszd a kedvenc futárplatformod az azonnali rendeléshez, vagy látogass el hozzánk a Nyugatinál.</p>
       </div>
 
       <div class="delivery-cards">
@@ -355,14 +351,14 @@
           <span class="deliv-arrow" data-copy="openPlatform">Megnyitás →</span>
         </a>
 
-        <a class="deliv-card" data-tel>
+        <a class="deliv-card" data-map target="_blank" rel="noopener">
           <div class="deliv-top">
             <span class="brand-dot gold" aria-hidden="true"></span>
-            <span class="deliv-kicker" data-phone>+36 70 607 0761</span>
+            <span class="deliv-kicker">TERÉZ KÖRÚT 62</span>
           </div>
-          <h3 data-copy="pickupCall">Hívás elvitelhez</h3>
-          <p data-copy="pickupDesc">Előrendelés telefonon — vedd át sorban állás nélkül a Nyugatinál.</p>
-          <span class="deliv-arrow" data-copy="callNow">Hívás most →</span>
+          <h3 data-copy="pickupVisit">Személyes elvitel</h3>
+          <p data-copy="pickupDesc">Ugorj be hozzánk a Nyugatinál — frissen a grillről, mindennap 09:00–05:00 között.</p>
+          <span class="deliv-arrow" data-copy="directionsArrow">Útvonal →</span>
         </a>
       </div>
     </div>
@@ -402,47 +398,16 @@
         </div>
       </div>
 
-      <div id="reserve" class="reserve-visit-grid">
-        <div class="reserve-card">
-          <p class="eyebrow-muted" data-copy="reserveEyebrow">ASZTALFOGLALÁS</p>
-          <h3 class="card-heading" data-copy="reserveHeading">Készíts gyors foglalási kérést</h3>
-          <p class="card-sub" data-copy="reserveIntro">Add meg az időpontot és a létszámot, vagy hívj minket közvetlenül nagyobb társaság esetén.</p>
-
-          <form id="booking" class="booking-form">
-            <div class="form-grid">
-              <label><span data-copy="date">Dátum</span><input type="date" id="date" required><small id="date-error" class="error"></small></label>
-              <label><span data-copy="time">Időpont</span><input type="time" id="time" required><small id="time-error" class="error"></small></label>
-              <label><span data-copy="guests">Vendégek</span><select id="guests" required></select></label>
-              <label><span data-copy="areaLabel">Terem</span><select id="area" required></select></label>
-            </div>
-            <p class="form-note" data-copy="availability">A foglalás gombra kattintva közvetlenül megnyílik a török nyelvű WhatsApp-üzenet.</p>
-            <div class="form-actions">
-              <button class="btn-gold" type="submit" data-copy="prepare">Foglalás WhatsAppon</button>
-              <a class="btn-ink-outline" data-tel data-copy="call">Étterem hívása</a>
-            </div>
-            <div class="result" id="result" hidden>
-              <p class="form-note" data-copy="prepared">A török nyelvű WhatsApp foglalási üzenet elkészült.</p>
-              <textarea id="request" readonly rows="3" aria-label="Foglalási kérés"></textarea>
-              <div class="form-actions">
-                <button type="button" class="btn-ink-outline" data-copy-action="request" data-copy="copyRequest">Kérés másolása</button>
-                <a id="whatsapp" class="btn-gold" target="_blank" rel="noopener" hidden data-copy="whatsapp">Megnyitás WhatsAppban</a>
-              </div>
-              <p id="request-status" role="status" class="form-note"></p>
-            </div>
-          </form>
-        </div>
-
+      <div class="visit-wrap">
         <div id="visit" class="visit-card">
           <p class="eyebrow-gold" data-copy="visitEyebrow">NYUGATI PÁLYAUDVAR</p>
           <h3 class="card-heading light" data-copy="visit">Hol találsz minket?</h3>
           <address id="address">1066 Budapest, Teréz körút 62</address>
           <p class="hours-line"><strong data-copy="hours">Nyitvatartás</strong> · <span data-copy="schedule">Mindennap 09:00–05:00</span></p>
-          <p class="phone-line" data-phone>+36 70 607 0761</p>
 
           <div class="visit-actions">
             <a class="btn-gold" data-map target="_blank" rel="noopener" data-copy="directions">Útvonal tervezése</a>
             <button class="btn-glass" type="button" data-copy-action="address" data-copy="copyAddress">Cím másolása</button>
-            <a class="btn-glass" data-tel data-copy="call">Hívás</a>
           </div>
           <p id="address-status" role="status" class="form-note light"></p>
           <a class="gold-link small" data-place target="_blank" rel="noopener" data-copy="checkHours">Aktuális nyitvatartás a Google Térképen →</a>
@@ -489,7 +454,7 @@
 <div class="floating-capsule" aria-label="Quick actions">
   <button type="button" class="cap-btn primary" data-open-order data-copy="orderDelivery">Házhozszállítás</button>
   <span class="cap-sep" aria-hidden="true"></span>
-  <a href="#reserve" class="cap-btn" data-copy="reserve">Foglalás</a>
+  <a href="#visit" class="cap-btn" data-copy="location">Elérhetőség</a>
 </div>
 
 <nav class="mobile-dock" aria-label="Mobile quick actions">
@@ -504,10 +469,6 @@
   <a data-map target="_blank" rel="noopener" class="dock-item">
     <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z"/><circle cx="12" cy="11" r="2"/></svg>
     <span data-copy="dockMap">Útvonal</span>
-  </a>
-  <a data-tel class="dock-item">
-    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-    <span data-copy="dockCall">Hívás</span>
   </a>
 </nav>
 
@@ -531,10 +492,6 @@
       <a class="modal-platform foodora" data-foodora href="https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62" target="_blank" rel="noopener">
         <span class="modal-plat-left"><span class="brand-dot foodora" aria-hidden="true"></span><span data-copy="foodoraOrder">Rendelés foodorán</span></span>
         <span aria-hidden="true">→</span>
-      </a>
-      <a class="modal-platform pickup" data-tel>
-        <span class="modal-plat-left"><span class="brand-dot gold" aria-hidden="true"></span><span data-copy="pickupCall">Hívás elvitelhez</span></span>
-        <span aria-hidden="true">📞</span>
       </a>
     </div>
   </div>

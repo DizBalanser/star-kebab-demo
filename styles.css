@@ -214,6 +214,7 @@ h3{font-size:1.5rem;line-height:1.15}
 .quote-card footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.3rem;font-size:.8rem;color:var(--muted)}
 .quote-card footer span{font-weight:700;color:var(--ink)}
 
+.visit-wrap{padding-top:clamp(2.75rem,5vw,4rem)}
 .reserve-visit-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;padding-top:clamp(2.75rem,5vw,4rem)}
 .reserve-card{background:var(--card-light);border:1px solid var(--line-light);border-radius:var(--radius);padding:clamp(1.35rem,3vw,2.2rem);box-shadow:var(--shadow-light)}
 .visit-card{background:var(--espresso);color:var(--ivory);border-radius:var(--radius);padding:clamp(1.35rem,3vw,2.2rem);display:flex;flex-direction:column;justify-content:center}
@@ -302,7 +303,7 @@ textarea{resize:vertical;margin-bottom:.75rem}
 
   .mobile-dock{
     position:fixed;left:0;right:0;bottom:0;z-index:55;
-    display:grid;grid-template-columns:repeat(4,1fr);gap:.3rem;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.3rem;
     background:rgba(20,17,15,.96);backdrop-filter:blur(12px);
     border-top:1px solid var(--line-dark);
     padding:.42rem .55rem calc(.42rem + env(safe-area-inset-bottom));

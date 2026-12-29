@@ -1,9 +1,7 @@
 "use strict";
 
 const restaurant = {
-  phone: "+36 70 607 0761",
   directions: "https://www.google.com/maps/dir/?api=1&destination=47.509586%2C19.0568411",
-  whatsapp: "36706070761",
   foodora: "https://www.foodora.hu/restaurant/cdei/star-kebab-terez-62",
   place: "https://www.google.com/maps?cid=11453499582658928041",
   reviews: "https://www.google.com/maps/place/Star+Kebab+T%C3%B6r%C3%B6k+%C3%89tterem/@47.509586,19.0568411,17z/data=!4m8!3m7!1s0x4741dc0d3fbd580b:0x9ef3012feb785da9!8m2!3d47.509586!4d19.0568411!9m1!1b1!16s%2Fg%2F1tjdvpg4",
@@ -15,7 +13,6 @@ const copy = {
     skip: "Ugrás a tartalomhoz",
     menu: "Étlap",
     delivery: "Rendelés",
-    reserve: "Foglalás",
     location: "Elérhetőség",
     orderOnline: "Online rendelés",
     eyebrowHero: "AUTENTIKUS TÖRÖK GRILL · NYUGATI, BUDAPEST",
@@ -55,15 +52,15 @@ const copy = {
     fullMenu: "Teljes étlap és élő árak a Wolton →",
     deliveryEyebrow: "KÉNYELMES RENDELÉS",
     deliveryTitle: "Rendelj házhoz vagy elvitelre",
-    deliveryIntro: "Válaszd a kedvenc futárplatformod az azonnali rendeléshez, vagy hívj minket közvetlenül friss elvitelhez.",
+    deliveryIntro: "Válaszd a kedvenc futárplatformod az azonnali rendeléshez, vagy látogass el hozzánk a Nyugatinál.",
     woltOrder: "Rendelés Wolton",
     woltDesc: "Élő étlap, fotók és gyors budapesti kiszállítás egy koppintással.",
     foodoraOrder: "Rendelés foodorán",
     foodoraDesc: "Kényelmes rendelés és nyomon követhető szállítás a Teréz körútról.",
-    pickupCall: "Hívás elvitelhez",
-    pickupDesc: "Előrendelés telefonon — vedd át sorban állás nélkül a Nyugatinál.",
+    pickupVisit: "Személyes elvitel",
+    pickupDesc: "Ugorj be hozzánk a Nyugatinál — frissen a grillről, mindennap 09:00–05:00 között.",
     openPlatform: "Megnyitás →",
-    callNow: "Hívás most →",
+    directionsArrow: "Útvonal →",
     reviewsEyebrow: "VENDÉGEINK MONDTÁK",
     reviews: "Vélemények",
     readReviews: "Google Maps vélemények",
@@ -73,21 +70,6 @@ const copy = {
     secondReviewQuote: "„Gyors kiszolgálás, igazi török ízek és még hajnali 3-kor is forró, friss dürümöt kapsz.”",
     thirdReviewQuote: "„Kedves csapat és nagy adagok — az İskender és az Adana dürüm különösen top.”",
     reviewExcerpt: "Google-vélemény · 5/5",
-    reserveEyebrow: "ASZTALFOGLALÁS",
-    reserveHeading: "Készíts gyors foglalási kérést",
-    reserveIntro: "Add meg az időpontot és a létszámot, vagy hívj minket közvetlenül nagyobb társaság esetén.",
-    call: "Étterem hívása",
-    date: "Dátum",
-    time: "Időpont",
-    guests: "Vendégek",
-    areaLabel: "Terem",
-    areaOptions: { main: "Fő vendégtér", cabin: "Privát terem (társaságoknak)" },
-    availability: "A gombra kattintva közvetlenül megnyílik az előre kitöltött török nyelvű WhatsApp-üzenet.",
-    prepare: "Foglalás WhatsAppon",
-    prepared: "A török nyelvű WhatsApp foglalási üzenet elkészült.",
-    requestLabel: "Foglalási kérés",
-    copyRequest: "Kérés másolása",
-    whatsapp: "Megnyitás WhatsAppban",
     visitEyebrow: "NYUGATI PÁLYAUDVAR",
     visit: "Hol találsz minket?",
     hours: "Nyitvatartás",
@@ -98,25 +80,19 @@ const copy = {
     demo: "© 2026 Star Kebab Török Étterem · 1066 Budapest, Teréz körút 62",
     copied: "Másolva.",
     selectText: "A kijelölt szöveg kézzel is másolható.",
-    dateMissing: "Válassz dátumot.",
-    timeMissing: "Adj meg egy időpontot.",
-    past: "Válassz egy jövőbeli időpontot.",
     filters: ["Összes", "Nyársak és kebabok", "Döner és szendvics", "Leves és desszert"],
     tags: { popular: "Népszerű", grill: "Grill", veg: "Vega" },
     dockMenu: "Étlap",
     dockOrder: "Rendelés",
     dockMap: "Útvonal",
-    dockCall: "Hívás",
     modalEyebrow: "GYORS RENDELÉS",
     modalTitle: "Válassz rendelési módot",
     modalSubtitle: "Válaszd ki a kedvenc platformod — közvetlenül a Star Kebab Nyugati oldalára viszünk.",
-    message: (date, time, guests) => `Üdvözlöm! Szeretnék érdeklődni asztalfoglalásról a nyugati Star Kebabban. Dátum: ${date}, időpont: ${time}, létszám: ${guests} fő. Köszönöm!`,
   },
   en: {
     skip: "Skip to content",
     menu: "Menu",
     delivery: "Order",
-    reserve: "Reserve",
     location: "Visit",
     orderOnline: "Order Online",
     eyebrowHero: "AUTHENTIC TURKISH GRILL · NYUGATI, BUDAPEST",
@@ -156,15 +132,15 @@ const copy = {
     fullMenu: "Full menu & live prices on Wolt →",
     deliveryEyebrow: "SEAMLESS DELIVERY",
     deliveryTitle: "Order delivery or fast pickup",
-    deliveryIntro: "Jump straight to Star Kebab Nyugati on your favorite delivery platform, or call ahead for fresh pickup.",
+    deliveryIntro: "Jump straight to Star Kebab Nyugati on your favorite delivery platform, or drop by our restaurant.",
     woltOrder: "Order on Wolt",
     woltDesc: "Live menu, photos and fast Budapest courier delivery in one tap.",
     foodoraOrder: "Order on foodora",
     foodoraDesc: "Easy ordering and live courier tracking directly from Teréz körút.",
-    pickupCall: "Call for Pickup",
-    pickupDesc: "Order ahead by phone and pick up hot without waiting in line.",
+    pickupVisit: "Walk-in Takeaway",
+    pickupDesc: "Drop by near Nyugati Station — fresh off the charcoal grill daily 09:00–05:00.",
     openPlatform: "Open →",
-    callNow: "Call now →",
+    directionsArrow: "Directions →",
     reviewsEyebrow: "GUEST PRAISE",
     reviews: "Reviews",
     readReviews: "Reviews on Google Maps",
@@ -174,21 +150,6 @@ const copy = {
     secondReviewQuote: "“Fast service, authentic Turkish taste, and you get hot fresh dürüm even at 3 AM.”",
     thirdReviewQuote: "“Friendly staff and generous plates — the İskender kebab and Adana dürüm are top notch.”",
     reviewExcerpt: "Google review · 5/5",
-    reserveEyebrow: "TABLE REQUEST",
-    reserveHeading: "Prepare a quick table request",
-    reserveIntro: "Choose your date, time and party size, or call the restaurant directly for large groups.",
-    call: "Call restaurant",
-    date: "Date",
-    time: "Time",
-    guests: "Guests",
-    areaLabel: "Seating Area",
-    areaOptions: { main: "Main Dining Hall", cabin: "Private Group Room" },
-    availability: "Clicking Book opens WhatsApp directly with a ready-to-send Turkish reservation message.",
-    prepare: "Book via WhatsApp",
-    prepared: "Your Turkish WhatsApp reservation message is ready.",
-    requestLabel: "Table request",
-    copyRequest: "Copy request",
-    whatsapp: "Open in WhatsApp",
     visitEyebrow: "NYUGATI STATION",
     visit: "Visit Us",
     hours: "Hours",
@@ -199,25 +160,19 @@ const copy = {
     demo: "© 2026 Star Kebab Turkish Restaurant · 1066 Budapest, Teréz körút 62",
     copied: "Copied.",
     selectText: "You can copy the selected text manually.",
-    dateMissing: "Choose a date.",
-    timeMissing: "Enter a time.",
-    past: "Choose a future time.",
     filters: ["All", "Skewers & Kebabs", "Döner & Wraps", "Soups & Sweets"],
     tags: { popular: "Popular", grill: "Grill", veg: "Veg" },
     dockMenu: "Menu",
     dockOrder: "Order",
     dockMap: "Map",
-    dockCall: "Call",
     modalEyebrow: "FAST ORDERING",
     modalTitle: "Choose how to order",
     modalSubtitle: "Pick your preferred platform — we'll take you straight to Star Kebab Nyugati.",
-    message: (date, time, guests) => `Hello! I'd like to ask about booking a table at Star Kebab Nyugati on ${date} at ${time} for ${guests}. Thank you!`,
   },
   tr: {
     skip: "İçeriğe geç",
     menu: "Menü",
     delivery: "Sipariş",
-    reserve: "Rezervasyon",
     location: "Konum",
     orderOnline: "Online Sipariş",
     eyebrowHero: "OTANTİK TÜRK IZGARASI · NYUGATI, BUDAPEŞTE",
@@ -257,15 +212,15 @@ const copy = {
     fullMenu: "Tüm menü ve güncel fiyatlar Wolt'ta →",
     deliveryEyebrow: "KOLAY SİPARİŞ",
     deliveryTitle: "Adrese veya gel-al sipariş ver",
-    deliveryIntro: "Tercih ettiğiniz sipariş platformuna tek dokunuşla geçin veya sıcak gel-al için bizi doğrudan arayın.",
+    deliveryIntro: "Tercih ettiğiniz sipariş platformuna tek dokunuşla geçin veya Nyugati şubemize uğrayın.",
     woltOrder: "Wolt'tan Sipariş Ver",
     woltDesc: "Güncel menü, fotoğraflar ve Budapeşte'de hızlı kurye teslimatı.",
     foodoraOrder: "foodora'dan Sipariş Ver",
     foodoraDesc: "Teréz körút şubemizden kolay ve hızlı çevrimiçi sipariş.",
-    pickupCall: "Gel-Al İçin Ara",
-    pickupDesc: "Telefonla önceden sipariş verin, beklemeden sıcak teslim alın.",
+    pickupVisit: "Gel-Al Ziyaret",
+    pickupDesc: "Nyugati İstasyonu yakınındaki şubemize uğrayın — her gün 09:00–05:00 sıcak servis.",
     openPlatform: "Aç →",
-    callNow: "Hemen Ara →",
+    directionsArrow: "Yol Tarifi →",
     reviewsEyebrow: "MİSAFİR YORUMLARI",
     reviews: "Yorumlar",
     readReviews: "Google Haritalar Yorumları",
@@ -275,21 +230,6 @@ const copy = {
     secondReviewQuote: "“Hızlı servis, gerçek Türk lezzeti; gece 3'te bile sıcak ve taze dürüm bulabiliyorsunuz.”",
     thirdReviewQuote: "“Temiz mekan ve güler yüzlü ekip — İskender ve Adana dürüm kesinlikle favorimiz.”",
     reviewExcerpt: "Google yorumu · 5/5",
-    reserveEyebrow: "MASA TALEBİ",
-    reserveHeading: "Hızlı masa talebi oluştur",
-    reserveIntro: "Tarih, saat ve kişi sayısını seçin veya kalabalık gruplar için doğrudan restoranı arayın.",
-    call: "Restoranı Ara",
-    date: "Tarih",
-    time: "Saat",
-    guests: "Kişi",
-    areaLabel: "Bölüm",
-    areaOptions: { main: "Ana Salon", cabin: "Özel Grup Salonu" },
-    availability: "Butona tıkladığınızda Türkçe rezervasyon mesajıyla doğrudan WhatsApp açılır.",
-    prepare: "WhatsApp ile Rezervasyon",
-    prepared: "Türkçe WhatsApp rezervasyon mesajınız hazır.",
-    requestLabel: "Rezervasyon mesajı",
-    copyRequest: "Mesajı kopyala",
-    whatsapp: "WhatsApp'ta Aç",
     visitEyebrow: "NYUGATI İSTASYONU",
     visit: "Bizi Ziyaret Edin",
     hours: "Çalışma Saatleri",
@@ -300,19 +240,14 @@ const copy = {
     demo: "© 2026 Star Kebab Türk Restoranı · 1066 Budapeşte, Teréz körút 62",
     copied: "Kopyalandı.",
     selectText: "Seçili metni manuel kopyalayabilirsiniz.",
-    dateMissing: "Tarih seçin.",
-    timeMissing: "Saat girin.",
-    past: "İleri bir tarih/saat seçin.",
     filters: ["Tümü", "Şiş ve Kebaplar", "Döner ve Sandviç", "Çorba ve Tatlı"],
     tags: { popular: "Popüler", grill: "Izgara", veg: "Vejetaryen" },
     dockMenu: "Menü",
     dockOrder: "Sipariş",
     dockMap: "Harita",
-    dockCall: "Ara",
     modalEyebrow: "HIZLI SİPARİŞ",
     modalTitle: "Sipariş yöntemini seç",
     modalSubtitle: "Tercih ettiğin platformu seç — seni doğrudan Star Kebab Nyugati sayfasına yönlendirelim.",
-    message: (date, time, guests, areaName = "Ana Salon") => `Merhaba! Star Kebab Nyugati için ${date} tarihinde saat ${time}'de ${guests} kişilik (${areaName}) masa rezervasyonu yapmak istiyorum. Teşekkürler!`,
   },
 };
 
@@ -431,12 +366,6 @@ const menu = [
 
 const byId = (id) => document.getElementById(id);
 const headerWrap = byId("site-header");
-const date = byId("date");
-const time = byId("time");
-const guests = byId("guests");
-const area = byId("area");
-const form = byId("booking");
-const request = byId("request");
 const search = byId("menu-search");
 const orderModal = byId("order-modal");
 const dishNote = byId("order-dish-note");
@@ -447,22 +376,13 @@ const budapestClock = new Intl.DateTimeFormat("sv-SE", {
 
 let language = "hu";
 let activeCategory = 0;
-let validated = false;
-let prepared = false;
 let selectedDishName = "";
 const text = () => copy[language];
 
-for (const count of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 20, 25, 30]) {
-  guests.add(new Option(count, count, count === 2, count === 2));
-}
 document.querySelectorAll("[data-map]").forEach((link) => { link.href = restaurant.directions; });
 document.querySelectorAll("[data-foodora]").forEach((link) => { link.href = restaurant.foodora; });
-document.querySelectorAll("[data-tel]").forEach((link) => { link.href = "tel:" + restaurant.phone.replaceAll(" ", ""); });
 document.querySelector("[data-review-link]").href = restaurant.reviews;
 document.querySelector("[data-place]").href = restaurant.place;
-document.querySelectorAll("[data-phone]").forEach((node) => { node.textContent = restaurant.phone; });
-date.min = budapestClock.format(new Date()).slice(0, 10);
-form.noValidate = true;
 search.addEventListener("input", renderMenu);
 
 function syncHeaderScroll() {
@@ -620,36 +540,6 @@ function renderReviews() {
   byId("review-date").textContent = text().reviewDate(dateLabel.format(new Date(checked)));
 }
 
-function validate() {
-  const now = budapestClock.format(new Date());
-  date.min = now.slice(0, 10);
-  const dateError = !date.value ? "dateMissing" : date.value < date.min ? "past" : "";
-  const timeError = !time.value ? "timeMissing" : !dateError && date.value + " " + time.value <= now ? "past" : "";
-  for (const [field, error] of [[date, dateError], [time, timeError]]) {
-    const errorId = field.id + "-error";
-    byId(errorId).textContent = error ? text()[error] : "";
-    field.setAttribute("aria-invalid", Boolean(error));
-    field.setAttribute("aria-describedby", errorId);
-  }
-  return dateError ? date : timeError ? time : null;
-}
-
-function showRequest() {
-  const displayDate = new Intl.DateTimeFormat("tr-TR", {
-    dateStyle: "long", timeZone: "UTC",
-  }).format(new Date(date.value + "T12:00:00Z"));
-  const areaTr = area && area.value === "cabin" ? copy.tr.areaOptions.cabin : copy.tr.areaOptions.main;
-  request.value = copy.tr.message(displayDate, time.value, guests.value, areaTr);
-  const whatsappUrl = "https://wa.me/" + restaurant.whatsapp + "?text=" + encodeURIComponent(request.value);
-  const whatsapp = byId("whatsapp");
-  if (restaurant.whatsapp) {
-    whatsapp.href = whatsappUrl;
-    whatsapp.hidden = false;
-  }
-  byId("result").hidden = false;
-  return whatsappUrl;
-}
-
 function renderLanguage() {
   document.documentElement.lang = language;
   const woltLang = language === "hu" ? "hu" : "en";
@@ -664,24 +554,13 @@ function renderLanguage() {
   });
   search.placeholder = text().searchPlaceholder;
   document.querySelectorAll("[data-alt]").forEach((image) => { image.alt = text()[image.dataset.alt]; });
-  request.setAttribute("aria-label", text().requestLabel);
   if (selectedDishName && !orderModal.hidden) {
     dishNote.textContent = text().selectedDishPrefix + selectedDishName;
   }
-  byId("request-status").textContent = "";
   byId("address-status").textContent = "";
-  if (area) {
-    const selectedArea = area.value || "main";
-    area.replaceChildren(
-      new Option(text().areaOptions.main, "main", selectedArea === "main", selectedArea === "main"),
-      new Option(text().areaOptions.cabin, "cabin", selectedArea === "cabin", selectedArea === "cabin"),
-    );
-  }
   updateOpenStatus();
   renderMenu();
   renderReviews();
-  if (validated) validate();
-  if (prepared) showRequest();
 }
 
 document.querySelectorAll("[data-lang]").forEach((button) => button.addEventListener("click", () => {
@@ -689,51 +568,20 @@ document.querySelectorAll("[data-lang]").forEach((button) => button.addEventList
   renderLanguage();
 }));
 
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  validated = true;
-  const invalid = validate();
-  if (invalid) {
-    invalid.focus();
-    return;
-  }
-  prepared = true;
-  const whatsappUrl = showRequest();
-  request.focus();
-  if (whatsappUrl) {
-    window.open(whatsappUrl, "_blank", "noopener");
-  }
-});
-
-form.addEventListener("input", () => {
-  const invalid = validated ? validate() : null;
-  if (prepared) {
-    prepared = !invalid;
-    byId("result").hidden = !prepared;
-    if (prepared) showRequest();
-  }
-  byId("request-status").textContent = "";
-});
-
 document.querySelectorAll("[data-copy-action]").forEach((button) => button.addEventListener("click", async () => {
   const target = button.dataset.copyAction;
   const node = byId(target);
-  const value = target === "request" ? node.value : node.textContent;
+  const value = node.textContent;
   const status = byId(target + "-status");
   try {
     await navigator.clipboard.writeText(value);
     status.textContent = text().copied;
   } catch {
-    if (target === "request") {
-      node.focus();
-      node.select();
-    } else {
-      const selection = window.getSelection();
-      const range = document.createRange();
-      range.selectNodeContents(node);
-      selection.removeAllRanges();
-      selection.addRange(range);
-    }
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(node);
+    selection.removeAllRanges();
+    selection.addRange(range);
     status.textContent = text().selectText;
   }
 }));
